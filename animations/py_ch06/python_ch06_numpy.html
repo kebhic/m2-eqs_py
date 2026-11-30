@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>NumPy : tableaux et calcul vectorisé</title>
+<link href="python_ch06_numpy_assets/reveal.css" rel="stylesheet"/>
+<link href="python_ch06_numpy_assets/black.css" rel="stylesheet"/>
+<!-- Theme used for syntax highlighting of code -->
+<!-- <link rel="stylesheet" href="lib/css/zenburn.css"> -->
+<link href="python_ch06_numpy_assets/zenburn.css" rel="stylesheet"/>
+<!-- <link rel="stylesheet" href="index.css"> -->
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s00_2f87b75e188eb979.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s01_c54ba782b40354f4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s01_c17eac9053914dbf.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s01_43daa8ae7ec6d013.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s01_9f98e2f7c6f4583f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s01_59932e3c02754dc3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s01_cf4abfadcf7d53c1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s01_88204b1afffd4aa4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s01_6154b049208a4652.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s02_3123396f7c059b09.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s02_312201e0228a88df.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s02_f57edfc29440f56d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s02_c8e4512ca249ef65.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s02_5f3867601772451a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s02_2e7ec374e2417259.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s02_23091abd22864e88.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s03_76c4f2906a2aa4ba.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s03_94731345ed79326a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s03_e09397c7a6ffe69a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s03_30b55bc71706b558.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s03_2d492c24c9dbdb29.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s03_3c52db66dc4bb747.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s03_290fc6b46f61b732.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s03_1eb855729b697d18.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s04_820ac864ba47f2a3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s05_382700bbe0b71d9e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s05_92e5391088d4662a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s05_b582dbf4c4f795cf.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s06_1657b91df9daf058.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s06_c6ca516e8e549dbf.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s06_0b332b66be248a91.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s06_e28a034e4cdcbc9a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s06_1bfe4b00ab506824.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s06_a50f6ce7db1a83a8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s06_39549f72220e0173.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s06_d70fe929b558e0ec.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s07_6d6f134f0759243b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s07_d46ed9301b3705d8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s07_13e23f7a49c9f510.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s07_4eac6394a5211c9b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s07_e97d4d1bfe2da4d7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s07_d2b67583e2604989.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s07_fba6e1ed0667733a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s07_3b11a557f19da393.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s08_8281b6e01c1885a5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s09_c70eba95b939061f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s09_23603fede41f427d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s09_ace671f5cef2c5a6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s09_6afc0191555d2875.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s09_3d1cee8802f2a6e4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s09_538f97f50c7d8ac0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s09_966a06a69b18cdd1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s09_bb80190e8bfeaa82.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s10_7dcc579a70e32b93.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s10_436ad7e13be6c585.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s10_391ca2ea457d1a46.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s11_0f555e7d92a58c30.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s11_8833905d48b07060.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s11_81b09799248b5260.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s12_0699acddac09f3e2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s12_dad878c3981ccef6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s12_a83b581e8576d13f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s12_c9fa4666040cecce.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s12_261a4b206cf9dc20.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s13_a59d8ba9cca9eff2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s13_295194a03fb42df8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s13_e96744e5f50b364e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s14_b09b9330da46e11c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s14_7a009207e04cbf4e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s14_2a6d91a7180f725e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s15_ef27a4e6a451cea1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s16_597e1c101e1457d6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s16_75ed107048e7b811.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s16_aaa2f46afde111cc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s16_4fcf06777b3a6fd3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s16_2d7660b49fa2c125.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s17_ba38fccdde2617aa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s17_5b7303c045d5e1e7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s17_c162d91994816eb9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s18_7d96d2f56a6aa9cd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s18_4355c357b83039d4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s18_46519b4d9bc48132.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s18_bf9112ca542ca9e8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s18_f4115165d6568e9b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s18_a78f6a5bed540d17.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s19_dc783b4ca58e5e29.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s19_e1ee21f566d74c77.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s19_fd856dc01e462538.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s20_ea70a2ae997d57e2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s20_6f98e8db3731b6d0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s20_2379d67d88c4a92e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s20_7536b5429aa812ca.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s20_0d4366b7b458afa0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s20_15ce97fcb3121f06.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s20_8a67b17df0feb70e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s21_dc9467aa772dc0c6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s22_fac936946dff7f74.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s22_98d0d18436e28924.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s23_cee2c3c853a67296.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s23_3fa929fb9b6efdce.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s23_87e01edbc8e82817.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s23_7c9a25d906abf68a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s24_f1ac6f28a043fd0f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s24_6ee2fab654035254.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s24_1e84e4fe0dbc7d7f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s25_292c77c3a0343eaa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s26_d33599fd3e34f834.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s26_59fe7ea012dddd25.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s26_957f5562915b4567.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s26_c9b2bf1d27e4f475.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s26_17b6aa37a4b4cdaa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s27_e44940bf102d559c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s27_fbbaae3d8b908b5c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s27_11e5b62748c0cd9f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s28_ab38ab09bc9b241c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s28_c4aa98aad9c0a2d5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s28_25ce2fe279931f69.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s28_4def1cf9a81ee3de.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s29_53a6bb0c43fb0108.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s30_c63fe78306630618.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s30_27fc36f269c6b22a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s30_e93270c2d96926d0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s30_c323c0de8c529e0e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s30_2f5807ed2008a87e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s30_765f119230aca935.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s30_904d6836d08fe564.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s31_31513dd6d298b9f1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s31_e3427c86b37ea6e8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s31_3448355cc21e9857.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s32_669f9ef5382d3db6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s32_39ed1c7d7f2db599.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s32_aa5975a80f8119ec.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s32_bacca9f0fe75cb59.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s32_659be01e04b55255.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s32_854dc5b4a6663267.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s32_c0cdd10af35c1e09.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s32_e1c4763e383695d2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s33_3fd98b4285adeb26.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s34_57667e611cccaabd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s34_cd19188845555458.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s34_71c7550223776860.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s35_5f0e61052d0bd674.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s35_d6889682dcdf5add.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s36_580d01478bdf3d83.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s36_a6554036654f76c3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s36_7924e037fc8bf89c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s36_4562292d5071e24c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s36_808336887bc22d58.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s36_bddedf179f2ed4dd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s36_79d37d24f2925d37.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s37_69c94c44b4b25434.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s37_0fe0f0e649dece69.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s38_dcb415f2c1ce3a45.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s38_de7e204db0b2e06f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s38_78dc41dde3b554d7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s38_223998a339fe15be.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s38_d1e95b5e3889f4f7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s38_4c69a65d827e0594.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s39_99120d191b7b1c11.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s39_236a35515085f591.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s39_a72cc74efde3cbb5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s40_d7d6a3f275985d22.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s40_766b24b8f07043fc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s40_0d04a264f0615e7d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s40_c4e94448fb2953a4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s40_ceb5eb27fb3e043d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s40_e5198107d35d9f30.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s41_55d21d8c8fd74ecb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s41_148de1102a0960eb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s41_7fd6c17bbab6190d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s41_387980ee5097b690.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s41_17bb63e77790706d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s42_121a8b095f856ea0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s42_ce5423d237b7f7aa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s42_6007cdff2c770267.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s42_0d0f36350f5c8969.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s42_66b7eb24705e68ad.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s43_acc6bfd5c8fbb620.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s43_905a815ffcd0426c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s43_ece25e40556cdd29.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s43_d8f9797ce57e9784.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s43_35c8949638a74ffe.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s43_b078c117b36c23c6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s43_5240c6c5df32cd9e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s44_b93a585b76fc281e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="python_ch06_numpy_assets/s45_a946ad8ef2f24eef.mp4">
+</section>
+</div>
+</div>
+<script src="python_ch06_numpy_assets/reveal.js"></script>
+<script src="python_ch06_numpy_assets/notes.js"></script>
+<!-- To include plugins, see: https://revealjs.com/plugins/ -->
+<!-- <script src="index.js"></script> -->
+<script>
+      Reveal.initialize({
+        // The "normal" size of the presentation, aspect ratio will
+        // be preserved when the presentation is scaled to fit different
+        // resolutions. Can be specified using percentage units.
+        width: '100%',
+        height: '100%',
+        // Factor of the display size that should remain empty around
+        // the content
+        margin: 0.04,
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+        maxScale: 2.0,
+        // Display presentation control arrows
+        controls: false,
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+        // Display a presentation progress bar
+        progress: false,
+        // Display the page number of the current slide
+        // - true:    Show slide number
+        // - false:   Hide slide number
+        //
+        // Can optionally be set as a string that specifies the number formatting:
+        // - "h.v":   Horizontal . vertical slide number (default)
+        // - "h/v":   Horizontal / vertical slide number
+        // - "c":   Flattened slide number
+        // - "c/t":   Flattened slide number / total slides
+        //
+        // Alternatively, you can provide a function that returns the slide
+        // number for the current slide. The function should take in a slide
+        // object and return an array with one string [slideNumber] or
+        // three strings [n1,delimiter,n2]. See #formatSlideNumber().
+        slideNumber: false,
+        // Can be used to limit the contexts in which the slide number appears
+        // - "all":      Always show the slide number
+        // - "print":    Only when printing to PDF
+        // - "speaker":  Only in the speaker view
+        showSlideNumber: 'all',
+        // Use 1 based indexing for # links to match slide number (default is zero
+        // based)
+        hashOneBasedIndex: false,
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: false,
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: false,
+        // Enable support for jump-to-slide navigation shortcuts
+        jumpToSlide: true,
+        // Push each slide change to the browser history.  Implies `hash: true`
+        history: false,
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+        // Optional function that blocks keyboard events when retuning false
+        //
+        // If you set this to 'focused', we will only capture keyboard events
+        // for embedded decks when they are in focus
+        keyboardCondition: null,
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+        // Enable the slide overview mode
+        overview: true,
+        // Vertical centering of slides
+        center: true,
+        // Enables touch navigation on devices with touch input
+        touch: true,
+        // Loop the presentation
+        loop: false,
+        // Change the presentation direction to be RTL
+        rtl: false,
+        // Changes the behavior of our navigation directions.
+        //
+        // "default"
+        // Left/right arrow keys step between horizontal slides, up/down
+        // arrow keys step between vertical slides. Space key steps through
+        // all slides (both horizontal and vertical).
+        //
+        // "linear"
+        // Removes the up/down arrows. Left/right arrows step through all
+        // slides (both horizontal and vertical).
+        //
+        // "grid"
+        // When this is enabled, stepping left/right from a vertical stack
+        // to an adjacent vertical stack will land you at the same vertical
+        // index.
+        //
+        // Consider a deck with six slides ordered in two vertical stacks:
+        // 1.1    2.1
+        // 1.2    2.2
+        // 1.3    2.3
+        //
+        // If you're on slide 1.3 and navigate right, you will normally move
+        // from 1.3 -> 2.1. If "grid" is used, the same navigation takes you
+        // from 1.3 -> 2.3.
+        navigationMode: 'default',
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+        // Turns fragments on and off globally
+        fragments: true,
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: true,
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+        // Flags if we should show a help overlay when the question-mark
+        // key is pressed
+        help: true,
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+        // Global override for autolaying embedded media (video/audio/iframe)
+        // - null:   Media will only autoplay if data-autoplay is present
+        // - true:   All media will autoplay, regardless of individual setting
+        // - false:  No media will autoplay, regardless of individual setting
+        autoPlayMedia: null,
+        // Global override for preloading lazy-loaded iframes
+        // - null:   Iframes with data-src AND data-preload will be loaded when within
+        //           the viewDistance, iframes with only data-src will be loaded when visible
+        // - true:   All iframes with data-src will be loaded when within the viewDistance
+        // - false:  All iframes with data-src will be loaded only when visible
+        preloadIframes: null,
+        // Can be used to globally disable auto-animation
+        autoAnimate: true,
+        // Optionally provide a custom element matcher that will be
+        // used to dictate which elements we can animate between.
+        autoAnimateMatcher: null,
+        // Default settings for our auto-animate transitions, can be
+        // overridden per-slide or per-element via data arguments
+        autoAnimateEasing: 'ease',
+        autoAnimateDuration: 1.0,
+        autoAnimateUnmatched: true,
+        // CSS properties that can be auto-animated. Position & scale
+        // is matched separately so there's no need to include styles
+        // like top/right/bottom/left, width/height or margin.
+        autoAnimateStyles: ['opacity', 'color', 'background-color', 'padding', 'font-size', 'line-height', 'letter-spacing', 'border-width', 'border-color', 'border-radius', 'outline', 'outline-offset'],
+        // Controls automatic progression to the next slide
+        // - 0:      Auto-sliding only happens if the data-autoslide HTML attribute
+        //           is present on the current slide or fragment
+        // - 1+:     All slides will progress automatically at the given interval
+        // - false:  No auto-sliding, even if data-autoslide is present
+        autoSlide: 0,
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+        // Use this method for navigation when auto-sliding (defaults to navigateNext)
+        autoSlideMethod: null,
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+        // Opens links in an iframe preview overlay
+        // Add `data-preview-link` and `data-preview-link="false"` to customize each link
+        // individually
+        previewLinks: false,
+        // Exposes the reveal.js API through window.postMessage
+        postMessage: true,
+        // Dispatches all reveal.js events to the parent window through postMessage
+        postMessageEvents: false,
+        // Focuses body when page changes visibility to ensure keyboard shortcuts work
+        focusBodyOnPageVisibilityChange: true,
+        // Transition style
+        transition: 'none', // none/fade/slide/convex/concave/zoom
+        // Transition speed
+        transitionSpeed: 'default', // default/fast/slow
+        // Transition style for full page slide backgrounds
+        backgroundTransition: 'none', // none/fade/slide/convex/concave/zoom
+        // The maximum number of pages a single slide can expand onto when printing
+        // to PDF, unlimited by default
+        pdfMaxPagesPerSlide: Number.POSITIVE_INFINITY,
+        // Prints each fragment on a separate slide
+        pdfSeparateFragments: true,
+        // Offset used to reduce the height of content within exported PDF pages.
+        // This exists to account for environment differences based on how you
+        // print to PDF. CLI printing options, like phantomjs and wkpdf, can end
+        // on precisely the total height of the document whereas in-browser
+        // printing has to end one pixel before.
+        pdfPageHeightOffset: -1,
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+        // The display mode that will be used to show slides
+        display: 'block',
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000
+      });
+      // Override SPACE to play / pause the video
+      Reveal.addKeyBinding(
+        {
+          keyCode: 32,
+          key: 'SPACE',
+          description: 'Play / pause video'
+        },
+        () => {
+          var currentVideos = Reveal.getCurrentSlide().slideBackgroundContentElement.getElementsByTagName("video");
+          if (currentVideos.length > 0) {
+            if (currentVideos[0].paused == true) currentVideos[0].play();
+            else currentVideos[0].pause();
+          } else {
+            Reveal.next();
+          }
+        }
+      );
+    </script>
+<!-- html_tactile -->
+<style>
+  .reveal .controls { color: #E8C55A !important; }
+  .reveal .progress { color: #E8C55A !important; height: 4px; }
+  #plein-ecran {
+    position: fixed; top: 12px; right: 12px; z-index: 40;
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 1px solid rgba(232, 197, 90, 0.7); background: rgba(5, 7, 10, 0.55); color: #E8C55A;
+    display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;
+    opacity: 0.75; transition: opacity 0.2s;
+  }
+  #plein-ecran:hover, #plein-ecran:focus-visible { opacity: 1; outline: 2px solid #E8C55A; outline-offset: 2px; }
+  #plein-ecran svg { width: 22px; height: 22px; }
+  #tourner {
+    position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 40;
+    padding: 10px 16px; border-radius: 10px; background: rgba(11, 31, 75, 0.92); color: #F4F6F8;
+    border: 1px solid #E8C55A; font: 500 15px "Fira Sans", system-ui, sans-serif; text-align: center;
+    max-width: 90vw; transition: opacity 0.6s; pointer-events: none;
+  }
+  #tourner[hidden] { display: none; }
+  @media (hover: hover) { #tourner { display: none; } }
+</style>
+<button id="plein-ecran" type="button" aria-label="Plein écran" title="Plein écran (F)">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+    <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>
+  </svg>
+</button>
+<div id="tourner" hidden>Tournez le téléphone pour agrandir. Touchez à droite pour avancer, à gauche pour revenir.</div>
+<script>
+(function () {
+  // Toucher (ou cliquer) : à droite, étape suivante ; à gauche, étape précédente.
+  // Les flèches, les liens et le bouton plein écran gardent leur rôle.
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.controls, button, a, .progress')) return;
+    if (e.clientX >= window.innerWidth / 2) Reveal.next(); else Reveal.prev();
+  });
+
+  // Plein écran : bouton et touche F ; en paysage sur un téléphone quand le navigateur le permet.
+  var racine = document.documentElement;
+  var bouton = document.getElementById('plein-ecran');
+  var demande = racine.requestFullscreen || racine.webkitRequestFullscreen;
+  if (!demande) { bouton.hidden = true; }
+  bouton.addEventListener('click', function () {
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      return;
+    }
+    var p = demande.call(racine);
+    if (p && p.then && screen.orientation && screen.orientation.lock) {
+      p.then(function () { screen.orientation.lock('landscape').catch(function () {}); }).catch(function () {});
+    }
+  });
+
+  // Un téléphone en portrait : un rappel, quelques secondes.
+  var rappel = document.getElementById('tourner');
+  function verifier() {
+    var portrait = window.matchMedia('(orientation: portrait)').matches;
+    var tactile = window.matchMedia('(hover: none)').matches;
+    if (portrait && tactile) {
+      rappel.hidden = false; rappel.style.opacity = 1;
+      clearTimeout(verifier.t);
+      verifier.t = setTimeout(function () { rappel.style.opacity = 0; setTimeout(function () { rappel.hidden = true; }, 700); }, 5000);
+    } else { rappel.hidden = true; }
+  }
+  window.addEventListener('orientationchange', function () { setTimeout(verifier, 300); });
+  verifier();
+})();
+</script>
+
+</body>
+</html>
