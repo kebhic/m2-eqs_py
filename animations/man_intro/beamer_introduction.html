@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Programmation scientifique Python pour l'économiste quantitativiste et le statisticien</title>
+<link href="beamer_introduction_assets/reveal.css" rel="stylesheet"/>
+<link href="beamer_introduction_assets/black.css" rel="stylesheet"/>
+<!-- Theme used for syntax highlighting of code -->
+<!-- <link rel="stylesheet" href="lib/css/zenburn.css"> -->
+<link href="beamer_introduction_assets/zenburn.css" rel="stylesheet"/>
+<!-- <link rel="stylesheet" href="index.css"> -->
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s00_9bc63a80c7ac7ba1.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s01_17010f7736e07b83.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s01_b58dccd62271bb74.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s01_79f6ca4534f56894.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s01_929ae50a7c4b1f2f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s01_7021584e522945fa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s01_de953d5b0e036480.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s02_f624f7f52a4177d2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s02_a9ae9b2fe0215fa0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s02_b562026093bee295.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s02_26bf86a182ed7ed8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s02_825c3d470ab4b5ea.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s02_457e2478905115b3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s02_7ede8fec15b617ae.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s02_c05d7ed1cbd59f50.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s03_dc8def7608194e2d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s04_52e7046a73945471.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s04_2e5963e809bc4489.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s04_55ea97cb2c6e6698.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s04_c73a0e2ec8649192.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s04_7882a16aa6a4e641.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s04_1a80623f49a53a6c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s04_122075514f0fc58e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s04_15aff17eafeed70a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s05_608e6f9506d67c00.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s05_69a71ac1d86a7625.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s06_dd2f9fbc63779777.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s07_25155a3ceb68b086.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s07_ea0dab47f68a0f03.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s08_de4faee36f41a3ae.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s08_8134b80bebceb87b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s08_169bdc355f374c1a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s08_c3c97ddbcc3faad5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s08_17d56f28b7ffcb8f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s08_0d4ddfc036fec1f8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s08_f9a28adbd2a62ce0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s09_9a01fec64731f8ff.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s10_0a90095f30da7db9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s10_c59649bd5bf54574.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s10_2c8787993c1ab3da.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s11_965745012d3a2922.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s11_22d5e520a4ee3797.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s12_7bf198be75ebf544.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s13_24a586bb5197b3c0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s13_a633821911e18eb8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s14_6cddba802ed29662.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s14_f6a8c84fa14b86a9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s14_80d995b357062b35.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s14_4ca85065d5dff995.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s14_de110d7a532aaffc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s14_c049d9f9a024f98f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s14_eb527cca0b8f61ef.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s15_c4811079e4569b3b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s16_c3cef7ed5053c59f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s16_a1ded34adbeaf885.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s17_698309f0f31eabef.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s17_88cca568c4079205.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s18_1f29a85d3f1ee957.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s18_2673ea61470b6c80.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s19_e1ce434ac511074f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s20_7f69a3a5471851ac.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s21_ad6e9f14b3eb720a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s21_df98889704c91f30.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s21_fb61435dc6e033b0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s21_236edb5d5d5010b6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s22_b1c8ef30a95f8943.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s23_1fbc018ab3084198.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s23_d67d79f5c8335c6b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s23_8105ddb6f9ab02be.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s23_b04b4a2fe2c04c7a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s24_859f94a57e03386e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s24_8af91aaba4ea0905.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s24_ffa2f60297eeee3d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s24_085868d6eec2f131.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s24_21964dfab38e62e5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s24_3195e379a828b3fc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s24_93adaea8f1376920.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s25_ba4b5abc39f8d974.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s25_d4755682ff99cffd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s25_d000110f85848bd5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s25_cc37d4fa3c2b455c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s25_df0e8a210ff36406.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s25_92566c60027e70b0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s26_44dddbba3d30b005.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s26_42c991bf0acbbbcd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s26_23002b355b805ff4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s26_7c8a4cc4c130dd18.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s27_1b2caf3771b62a12.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s27_b0a809cd2173baa5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s28_5a4f849a79235a96.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s28_85c987eb0aea1514.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s28_90d86ae5bff1cd5c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s29_7098af522f8bcaab.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s29_23816cf191cc0115.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s29_420e9242d615cb62.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s29_333c6b0b100a980c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s29_d7b66f7fea314957.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s30_4a1b7c21181ca52c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s31_83667f0f11d094dc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s31_50cb1ff9f12d8d00.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s31_b52949c153f9b4d7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s31_d65eaada305d4c47.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s31_00307d8bb5976136.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s31_abde85d01efbf132.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s31_b18908f417af14f9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s32_2c3f55978228173b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s33_0550c496e083eb4d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s33_2341a6aca89e2c50.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s33_6931a828bac6ab8d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s34_a7ecbbe996cdce74.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s34_3de0e6f302a6f650.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s35_5b3a5946a80bc068.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s36_a976f916c9f427a6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s36_2297dc56a8c64dbf.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s37_f9a7a76be19b2f60.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s37_1bc390361df9578d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s38_c33f6e38ff4aa6bb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s38_fc947f86386dd7b7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s39_432e10250753007a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s39_ba9c4253a9370725.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s39_e77ecc17eb116469.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s39_8477759eab4f73ed.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s40_5459b5aaa16cbafb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s40_2d65a115f358885f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s40_4d25b6708af89eca.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s40_f48e992b5391f20a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s40_dc6134c993e7a294.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s40_0f4619de306f52c3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s41_cb87eb3eb4ac7a5c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s41_5e12bd0b74f8f001.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s41_b66e4b6236e29481.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s41_82121bc8a84b8289.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s42_069a0b4b85dd1f8c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s42_1dfb4526860f3c8b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s42_49b1c43becf443a9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s42_006f263ef7fb13f0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s42_ff04437551803876.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s42_e6c4c41fcc706c53.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s42_4dc2661b720c594b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s43_0443c7860b2b747b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s43_5be7166acc4e2ab1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s43_1deeb165d0ff5d15.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s43_ff707282971a31dd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s43_2df8f28aa0f0c663.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s44_8fdb792635e8aca7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s44_5c4e2daaecb4ad6b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s44_cec0c49ca8cffff0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s45_b8fe99db9fb0a107.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s46_4366354035610fb7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s46_f2acb5846d73212f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s46_53c6a5819e6749b8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s46_1bb221db5cd7951b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s46_31fa79dd09f7a74b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s46_faddc58617cbd357.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s47_7a36e654463c1a74.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s47_e5e6394617bc3358.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s47_0955765b9f76dc78.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s48_8334d8b648c20a30.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s48_4a737e6b7d3cbf5f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s48_c7a1c00be1003e26.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s49_d1d61a3234ec5b8b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s49_b5c146c6e9a452e4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s49_96ce860ccac70945.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s50_d97b9053bb7bbbb0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s50_bcdecfdec9df1bda.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s50_c6fe08c536f86360.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s50_074ed7557ba43afe.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s51_3e29910769f70c68.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s51_48657dfeb7c25d63.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s51_a0075635953b8e73.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s51_be5745c0519dc1de.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s51_c4fcc136b827840d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s52_10e35e037c0e59fa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s52_a69a0a935fe937c3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s52_405c0eff30fd4b83.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s52_69dcf71dd6733dd8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s52_95c53793cb99e320.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s53_78b0026f074ec74c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s54_e33851e635e082b2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s54_67431d9f5d37b40e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s54_c8ecbf9bc69b1a88.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s54_5659420fc34fcc94.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s54_7f9ed7c03663116d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s55_281e07fba0ce3479.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s56_eed315bec62e7c1a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s57_18e62878a67ebc99.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s57_2c1488485afeccd3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s58_17c6b23d4449512c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s58_a849714379d8a31f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s58_1dda05d96a96da68.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s58_e3cf6f11a54de4a7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s58_e65f486dae557bc3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s59_8cbd26c202d12349.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s59_b9819487862ec93e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s59_3973806060534b45.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s59_db0a0a7b8814add6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s60_e5e6a2aa3edab600.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s61_6bf8a8fe950ef4ef.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s62_dfaddd555740576e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s62_6dde12b8de64a260.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s63_4dbab8890f10f6ec.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s63_51af05d004222058.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s63_55ce884d6800ce0d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s63_3569247c92cb4b43.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s64_18f56fb693dc6835.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s64_ac3ee90609ae0874.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s64_c89289cbb0e3f6d1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s64_35138de7179c8d2e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_19b79e2aaed3c931.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_9b3c4254a053c905.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_f90c6d074bbdc732.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_b0890ebea9c8cdae.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_05f92a9e7befe643.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_14d60ec26fa1d5b8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_d4c7f849065ed377.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_9779c19a66a7fa3a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_98ff7c2c6fe9cdcc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_dd50feb6f7c8eae3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s65_8a6405300b229b33.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s66_17c503fdea7bb437.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s66_d1b0a4682893f651.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s66_909868ed4f634c4d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s66_62f01d952207bea1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s66_2ad2196170286619.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s66_a24b354408913184.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s66_7522cd5498625bfd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s67_6b905513f89da6a4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s67_2c9ff99d7e7ccb12.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s67_ec41e829eba3faee.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s67_73f2f5c03ad6a5d4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s67_6f8a1c295abca5a2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s67_2a94cdac59fae4e9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s67_a0cbf6c837db9171.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s67_1b2713b041fd7147.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s67_db76f3c5d7b54dc3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s68_02b0d8d6e290169b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s68_c3b13c8d121e62b3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s68_ef11aee77d582a16.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s68_cb20bed49ff58693.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s68_f4222873b010b55d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s68_1b9add084259c665.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s68_506f07fff332c946.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s68_0706f2d8cb3a523a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s68_99da0f12382a2b20.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s69_60ba978977766d9e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s69_714088991c2fa327.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s70_6f4668af7d2ca7c0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s71_9bd645e8f870d248.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s72_7cb8dc1e4061b29c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s72_e6b0c6fe245543c9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s72_ffa6724674b89b5a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s72_5704c8ffaf7aa21e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s73_069d2b0e2e586d99.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s73_1983645abbc04b11.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s73_1919af6fc3303c51.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s73_dfc56ca5aa1af0a2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s73_3d71dd4ee043db45.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s73_4e74a58b784983f1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s73_f727df8e197af779.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="beamer_introduction_assets/s73_ed920b5e2667c9da.mp4">
+</section>
+</div>
+</div>
+<script src="beamer_introduction_assets/reveal.js"></script>
+<script src="beamer_introduction_assets/notes.js"></script>
+<!-- To include plugins, see: https://revealjs.com/plugins/ -->
+<!-- <script src="index.js"></script> -->
+<script>
+      Reveal.initialize({
+        // The "normal" size of the presentation, aspect ratio will
+        // be preserved when the presentation is scaled to fit different
+        // resolutions. Can be specified using percentage units.
+        width: '100%',
+        height: '100%',
+        // Factor of the display size that should remain empty around
+        // the content
+        margin: 0.04,
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+        maxScale: 2.0,
+        // Display presentation control arrows
+        controls: false,
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+        // Display a presentation progress bar
+        progress: false,
+        // Display the page number of the current slide
+        // - true:    Show slide number
+        // - false:   Hide slide number
+        //
+        // Can optionally be set as a string that specifies the number formatting:
+        // - "h.v":   Horizontal . vertical slide number (default)
+        // - "h/v":   Horizontal / vertical slide number
+        // - "c":   Flattened slide number
+        // - "c/t":   Flattened slide number / total slides
+        //
+        // Alternatively, you can provide a function that returns the slide
+        // number for the current slide. The function should take in a slide
+        // object and return an array with one string [slideNumber] or
+        // three strings [n1,delimiter,n2]. See #formatSlideNumber().
+        slideNumber: false,
+        // Can be used to limit the contexts in which the slide number appears
+        // - "all":      Always show the slide number
+        // - "print":    Only when printing to PDF
+        // - "speaker":  Only in the speaker view
+        showSlideNumber: 'all',
+        // Use 1 based indexing for # links to match slide number (default is zero
+        // based)
+        hashOneBasedIndex: false,
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: false,
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: false,
+        // Enable support for jump-to-slide navigation shortcuts
+        jumpToSlide: true,
+        // Push each slide change to the browser history.  Implies `hash: true`
+        history: false,
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+        // Optional function that blocks keyboard events when retuning false
+        //
+        // If you set this to 'focused', we will only capture keyboard events
+        // for embedded decks when they are in focus
+        keyboardCondition: null,
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+        // Enable the slide overview mode
+        overview: true,
+        // Vertical centering of slides
+        center: true,
+        // Enables touch navigation on devices with touch input
+        touch: true,
+        // Loop the presentation
+        loop: false,
+        // Change the presentation direction to be RTL
+        rtl: false,
+        // Changes the behavior of our navigation directions.
+        //
+        // "default"
+        // Left/right arrow keys step between horizontal slides, up/down
+        // arrow keys step between vertical slides. Space key steps through
+        // all slides (both horizontal and vertical).
+        //
+        // "linear"
+        // Removes the up/down arrows. Left/right arrows step through all
+        // slides (both horizontal and vertical).
+        //
+        // "grid"
+        // When this is enabled, stepping left/right from a vertical stack
+        // to an adjacent vertical stack will land you at the same vertical
+        // index.
+        //
+        // Consider a deck with six slides ordered in two vertical stacks:
+        // 1.1    2.1
+        // 1.2    2.2
+        // 1.3    2.3
+        //
+        // If you're on slide 1.3 and navigate right, you will normally move
+        // from 1.3 -> 2.1. If "grid" is used, the same navigation takes you
+        // from 1.3 -> 2.3.
+        navigationMode: 'default',
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+        // Turns fragments on and off globally
+        fragments: true,
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: true,
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+        // Flags if we should show a help overlay when the question-mark
+        // key is pressed
+        help: true,
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+        // Global override for autolaying embedded media (video/audio/iframe)
+        // - null:   Media will only autoplay if data-autoplay is present
+        // - true:   All media will autoplay, regardless of individual setting
+        // - false:  No media will autoplay, regardless of individual setting
+        autoPlayMedia: null,
+        // Global override for preloading lazy-loaded iframes
+        // - null:   Iframes with data-src AND data-preload will be loaded when within
+        //           the viewDistance, iframes with only data-src will be loaded when visible
+        // - true:   All iframes with data-src will be loaded when within the viewDistance
+        // - false:  All iframes with data-src will be loaded only when visible
+        preloadIframes: null,
+        // Can be used to globally disable auto-animation
+        autoAnimate: true,
+        // Optionally provide a custom element matcher that will be
+        // used to dictate which elements we can animate between.
+        autoAnimateMatcher: null,
+        // Default settings for our auto-animate transitions, can be
+        // overridden per-slide or per-element via data arguments
+        autoAnimateEasing: 'ease',
+        autoAnimateDuration: 1.0,
+        autoAnimateUnmatched: true,
+        // CSS properties that can be auto-animated. Position & scale
+        // is matched separately so there's no need to include styles
+        // like top/right/bottom/left, width/height or margin.
+        autoAnimateStyles: ['opacity', 'color', 'background-color', 'padding', 'font-size', 'line-height', 'letter-spacing', 'border-width', 'border-color', 'border-radius', 'outline', 'outline-offset'],
+        // Controls automatic progression to the next slide
+        // - 0:      Auto-sliding only happens if the data-autoslide HTML attribute
+        //           is present on the current slide or fragment
+        // - 1+:     All slides will progress automatically at the given interval
+        // - false:  No auto-sliding, even if data-autoslide is present
+        autoSlide: 0,
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+        // Use this method for navigation when auto-sliding (defaults to navigateNext)
+        autoSlideMethod: null,
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+        // Opens links in an iframe preview overlay
+        // Add `data-preview-link` and `data-preview-link="false"` to customize each link
+        // individually
+        previewLinks: false,
+        // Exposes the reveal.js API through window.postMessage
+        postMessage: true,
+        // Dispatches all reveal.js events to the parent window through postMessage
+        postMessageEvents: false,
+        // Focuses body when page changes visibility to ensure keyboard shortcuts work
+        focusBodyOnPageVisibilityChange: true,
+        // Transition style
+        transition: 'none', // none/fade/slide/convex/concave/zoom
+        // Transition speed
+        transitionSpeed: 'default', // default/fast/slow
+        // Transition style for full page slide backgrounds
+        backgroundTransition: 'none', // none/fade/slide/convex/concave/zoom
+        // The maximum number of pages a single slide can expand onto when printing
+        // to PDF, unlimited by default
+        pdfMaxPagesPerSlide: Number.POSITIVE_INFINITY,
+        // Prints each fragment on a separate slide
+        pdfSeparateFragments: true,
+        // Offset used to reduce the height of content within exported PDF pages.
+        // This exists to account for environment differences based on how you
+        // print to PDF. CLI printing options, like phantomjs and wkpdf, can end
+        // on precisely the total height of the document whereas in-browser
+        // printing has to end one pixel before.
+        pdfPageHeightOffset: -1,
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+        // The display mode that will be used to show slides
+        display: 'block',
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000
+      });
+      // Override SPACE to play / pause the video
+      Reveal.addKeyBinding(
+        {
+          keyCode: 32,
+          key: 'SPACE',
+          description: 'Play / pause video'
+        },
+        () => {
+          var currentVideos = Reveal.getCurrentSlide().slideBackgroundContentElement.getElementsByTagName("video");
+          if (currentVideos.length > 0) {
+            if (currentVideos[0].paused == true) currentVideos[0].play();
+            else currentVideos[0].pause();
+          } else {
+            Reveal.next();
+          }
+        }
+      );
+    </script>
+<!-- html_tactile -->
+<style>
+  .reveal .controls { color: #E8C55A !important; }
+  .reveal .progress { color: #E8C55A !important; height: 4px; }
+  #plein-ecran {
+    position: fixed; top: 12px; right: 12px; z-index: 40;
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 1px solid rgba(232, 197, 90, 0.7); background: rgba(5, 7, 10, 0.55); color: #E8C55A;
+    display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;
+    opacity: 0.75; transition: opacity 0.2s;
+  }
+  #plein-ecran:hover, #plein-ecran:focus-visible { opacity: 1; outline: 2px solid #E8C55A; outline-offset: 2px; }
+  #plein-ecran svg { width: 22px; height: 22px; }
+  #tourner {
+    position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 40;
+    padding: 10px 16px; border-radius: 10px; background: rgba(11, 31, 75, 0.92); color: #F4F6F8;
+    border: 1px solid #E8C55A; font: 500 15px "Fira Sans", system-ui, sans-serif; text-align: center;
+    max-width: 90vw; transition: opacity 0.6s; pointer-events: none;
+  }
+  #tourner[hidden] { display: none; }
+  @media (hover: hover) { #tourner { display: none; } }
+</style>
+<button id="plein-ecran" type="button" aria-label="Plein écran" title="Plein écran (F)">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+    <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>
+  </svg>
+</button>
+<div id="tourner" hidden>Tournez le téléphone pour agrandir. Touchez à droite pour avancer, à gauche pour revenir.</div>
+<script>
+(function () {
+  // Toucher (ou cliquer) : à droite, étape suivante ; à gauche, étape précédente.
+  // Les flèches, les liens et le bouton plein écran gardent leur rôle.
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.controls, button, a, .progress')) return;
+    if (e.clientX >= window.innerWidth / 2) Reveal.next(); else Reveal.prev();
+  });
+
+  // Plein écran : bouton et touche F ; en paysage sur un téléphone quand le navigateur le permet.
+  var racine = document.documentElement;
+  var bouton = document.getElementById('plein-ecran');
+  var demande = racine.requestFullscreen || racine.webkitRequestFullscreen;
+  if (!demande) { bouton.hidden = true; }
+  bouton.addEventListener('click', function () {
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      return;
+    }
+    var p = demande.call(racine);
+    if (p && p.then && screen.orientation && screen.orientation.lock) {
+      p.then(function () { screen.orientation.lock('landscape').catch(function () {}); }).catch(function () {});
+    }
+  });
+
+  // Un téléphone en portrait : un rappel, quelques secondes.
+  var rappel = document.getElementById('tourner');
+  function verifier() {
+    var portrait = window.matchMedia('(orientation: portrait)').matches;
+    var tactile = window.matchMedia('(hover: none)').matches;
+    if (portrait && tactile) {
+      rappel.hidden = false; rappel.style.opacity = 1;
+      clearTimeout(verifier.t);
+      verifier.t = setTimeout(function () { rappel.style.opacity = 0; setTimeout(function () { rappel.hidden = true; }, 700); }, 5000);
+    } else { rappel.hidden = true; }
+  }
+  window.addEventListener('orientationchange', function () { setTimeout(verifier, 300); });
+  verifier();
+})();
+</script>
+
+</body>
+</html>
