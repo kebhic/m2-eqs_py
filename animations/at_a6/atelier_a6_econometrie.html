@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Atelier A6 – Économétrie</title>
+<link href="atelier_a6_econometrie_assets/reveal.css" rel="stylesheet"/>
+<link href="atelier_a6_econometrie_assets/black.css" rel="stylesheet"/>
+<!-- Theme used for syntax highlighting of code -->
+<!-- <link rel="stylesheet" href="lib/css/zenburn.css"> -->
+<link href="atelier_a6_econometrie_assets/zenburn.css" rel="stylesheet"/>
+<!-- <link rel="stylesheet" href="index.css"> -->
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s00_e552c9414d2f2edd.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s01_100b4a1ae47ad004.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s01_5c98b4f3cd937eb5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s01_6352a40d751d2c9c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s01_de22bce5e1275bc9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s01_dfb3984d962055da.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s01_7590dec8ed47f12a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s01_6fa79f3180b67366.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s01_dfee92ad6b5b1996.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s02_34ab76ff26a815e6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s02_f92428980e912c2d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s02_ab5c8c7b671686e2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s02_d378f65610e8e759.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s02_e4e05aebd73835c8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s02_45a0dd17278e1a44.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s02_f441990c8e88fc02.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s02_3b7c4b6d4a611247.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s02_bc654a80217e3260.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s03_eecf8b2a6f4fa583.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s03_1fd96b95eccab0df.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s03_2f27f8654e72081b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s03_567c5fee73ce5ac4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s03_4fc683a272808cae.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s03_c80cdf6c92bfd880.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s03_c3e0273ae3dc9dac.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s03_415893447bc955b6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s03_b7a79c71131cc09c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s04_b9756c2f4609a26f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s05_4ddfe2a13ddf2d5e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s05_83fe84de7590d56d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s05_969cbcebf469dc40.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s05_9a36abae5b59ad88.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_12b3f9a730bb261c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_deb843dc7662788d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_6d3db1c000d9467a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_f2d70836395f47a6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_baab69465b18bdfa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_7687384ddd658ebb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_5faca9a050d7cb31.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_c5e6ed14afa81ed6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_09bd7a51a7fbaa0f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_1dfb06c84baa2a6e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s06_e1f3f8b055930d8d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s07_231fdbd6ecfcf4ad.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s07_1fc0b9b6058f0332.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s08_315e495439ef7c1d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s09_a60142b5903d4e3d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s09_6a57c21a01a8a300.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s09_4d29afe13beddd98.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s09_aefce4b7b4a1a9b2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s10_ca2c62fdb915237e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s10_8e8c3fa543898a6a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s10_77b61dcd6872cced.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s10_1d8529fbf08a00aa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s10_dd05175afa49935c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s10_2860eece36e548bb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s10_5a14b9c5bbaa0f89.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s10_7434255fc9fbee72.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s10_293f170b8b86b431.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s11_db2c2a3c7e123069.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s11_948c3d6865d551ec.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s12_38ef78fcb0e5e6d4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s12_2c6fe8ea596a3cab.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s12_4d47ee0d7f44cae7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s12_b89877bfc5a529a2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s13_3a4c092524117849.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s13_6347a2b265b84adc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s13_e09c93dd23b0a529.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s14_bb394be2dbe294f8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_2deec757cca86706.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_4127e6bb1ed077af.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_c7180ed0eb817274.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_f4f74710671c6183.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_28ba1a96bd525d6f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_ab8c64ecf87780b4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_621f41c00a3fb0d9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_d01904f85a8a9e60.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_319c2a45533e4b7d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_bdc39cd82878621d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s15_f7de5abf4c732370.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s16_0ab54541adf1cbaa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s16_74286def9ae74cee.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s16_e302563f8c4a1adb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s17_ac2c8b9f70959824.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s17_0ec076614c56f7aa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s17_8f22eb0fd8b71be0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s17_ae544fe3c62f1794.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s17_7fe3954881c2f58b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s17_673cf0014003b1e7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s18_4d5ed7bcad546156.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s18_180798ec1cfa7690.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s18_8e9d408d61655ddb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s19_dca536c32b6e6f7a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s20_eebe3dc8b300794d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s20_195f51a1f7c5ade5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s20_afbbe157ce23310e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s20_52d83419dba09ff6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s20_7ef191bbebb40e71.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s20_cc2d899e168f6fb6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s20_59b6030eee342bb5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s20_9fc693e1c5c7c7e1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s20_3e50880e9ad3f12c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s21_82b81425cb6403cd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s21_d852e163743f38a6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s21_ff77d27b7e81ca32.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s22_b0274d2574517357.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s22_ce5c1ce9d8b34799.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s22_e22e1e3d1bc8233c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s23_f73dcfc002b1ce5f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s23_07ec09a4e20c6969.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s23_d62bf50953af81f2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s24_217f44aa43828b8e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s25_46ac87b388751e88.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s25_b4ab7dd91463e385.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s25_601ba4e486e9b2dd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s25_de4e553b9e9f89ff.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s25_0826d5b0d1fb9468.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s25_31817d7e7025c2fe.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s25_b4638dbef16858c9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s26_1d228d48e3038d47.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s26_51897c4bcd20c3ff.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s26_2fca13073310d31f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s27_ed6547156b8b4b80.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_460556b9412db75b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_7289a67a46a018a2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_6e89b5e4db914699.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_a99d34310fd0f07a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_a99ecafab2f810a4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_d6bb08914a6cbdb5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_0678cca092129c2c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_f3f10e46b8106e84.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_40b5f9a7c6b67dc6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_cc5e9d4292e9ae66.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_6e6ae357cb8c1978.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s28_1228ebcac5e238ac.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s29_5b0a6e31732d0285.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s29_d4d6c37cdb231093.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s30_2308f08a8a49545f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s30_f55cffc502fd9532.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s30_02a24131cdcd0050.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s30_5394020b31a82b3f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s30_66d13e983a4f9aa2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s31_cef54e215a81fb09.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s31_25ae5eb6ceff550f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s31_9823717731f09925.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s31_f2337bc52b6e7e94.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s31_5bf7ec1440af73ee.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s32_5f838351dd6f9140.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s32_2b8eb6cb3112d8b1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s32_fce2f2d82aebd97b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s32_ed5f904e0fad26ec.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s32_7720c4ce63c7eb1e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s32_91270450c6bbd2de.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s32_d6e3d6fc410bae6b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s32_9ef552bf958fde91.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s33_bc44c6b86ca644f8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s33_335f4a2dd3ae6be8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s33_89b890bd44a0ec8b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s34_8721d7794d164c83.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s35_5a302abce4bdd265.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s35_dab1d5dbcc0014f2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s35_608bbb5923cb312a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s35_2943b823e5aa9450.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s36_2abce88069bf8cb3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s36_2ce408cdc857d686.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s36_b4c63f0edf4b7bc0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s36_ad96c95a1538b8ba.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s36_7273b029e7e448f4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s36_e6105766c71cb68d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s36_b9d7c0562de72408.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s36_f4984a392690e0d8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s36_49877645ae0e552e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s37_e77aa637735c485a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s37_26b7cfb751949a9d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s38_292c4c95c10bce04.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s38_f976bd06d5a6b188.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s38_fbb7d1fa750b79c7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s38_0662f561bef05311.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s38_37ee131e58310065.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s39_17cdc4c5ad335d26.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s39_e4586a40a646e94b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s39_651afd794265896e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s40_484bb5eef77f4f18.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s41_62c846be4598054e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s41_ef4fe50065030c14.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s41_fa19f7432732d7f7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s41_4064f95581d14a8f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s41_6245c2e4a1d6084a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s41_5bc81e18c12498e6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s42_33653e9a951ec000.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s42_8a669619a3181292.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s42_4c497a7e40f282df.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s42_7d06e71742c7d42e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s42_a0f639c3aaad48ce.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s42_de09e24930e609ed.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s43_8c50492fcce058f7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s43_8bcc6f6d9c466b71.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a6_econometrie_assets/s44_01cb3893eaf1dd14.mp4">
+</section>
+</div>
+</div>
+<script src="atelier_a6_econometrie_assets/reveal.js"></script>
+<script src="atelier_a6_econometrie_assets/notes.js"></script>
+<!-- To include plugins, see: https://revealjs.com/plugins/ -->
+<!-- <script src="index.js"></script> -->
+<script>
+      Reveal.initialize({
+        // The "normal" size of the presentation, aspect ratio will
+        // be preserved when the presentation is scaled to fit different
+        // resolutions. Can be specified using percentage units.
+        width: '100%',
+        height: '100%',
+        // Factor of the display size that should remain empty around
+        // the content
+        margin: 0.04,
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+        maxScale: 2.0,
+        // Display presentation control arrows
+        controls: false,
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+        // Display a presentation progress bar
+        progress: false,
+        // Display the page number of the current slide
+        // - true:    Show slide number
+        // - false:   Hide slide number
+        //
+        // Can optionally be set as a string that specifies the number formatting:
+        // - "h.v":   Horizontal . vertical slide number (default)
+        // - "h/v":   Horizontal / vertical slide number
+        // - "c":   Flattened slide number
+        // - "c/t":   Flattened slide number / total slides
+        //
+        // Alternatively, you can provide a function that returns the slide
+        // number for the current slide. The function should take in a slide
+        // object and return an array with one string [slideNumber] or
+        // three strings [n1,delimiter,n2]. See #formatSlideNumber().
+        slideNumber: false,
+        // Can be used to limit the contexts in which the slide number appears
+        // - "all":      Always show the slide number
+        // - "print":    Only when printing to PDF
+        // - "speaker":  Only in the speaker view
+        showSlideNumber: 'all',
+        // Use 1 based indexing for # links to match slide number (default is zero
+        // based)
+        hashOneBasedIndex: false,
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: false,
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: false,
+        // Enable support for jump-to-slide navigation shortcuts
+        jumpToSlide: true,
+        // Push each slide change to the browser history.  Implies `hash: true`
+        history: false,
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+        // Optional function that blocks keyboard events when retuning false
+        //
+        // If you set this to 'focused', we will only capture keyboard events
+        // for embedded decks when they are in focus
+        keyboardCondition: null,
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+        // Enable the slide overview mode
+        overview: true,
+        // Vertical centering of slides
+        center: true,
+        // Enables touch navigation on devices with touch input
+        touch: true,
+        // Loop the presentation
+        loop: false,
+        // Change the presentation direction to be RTL
+        rtl: false,
+        // Changes the behavior of our navigation directions.
+        //
+        // "default"
+        // Left/right arrow keys step between horizontal slides, up/down
+        // arrow keys step between vertical slides. Space key steps through
+        // all slides (both horizontal and vertical).
+        //
+        // "linear"
+        // Removes the up/down arrows. Left/right arrows step through all
+        // slides (both horizontal and vertical).
+        //
+        // "grid"
+        // When this is enabled, stepping left/right from a vertical stack
+        // to an adjacent vertical stack will land you at the same vertical
+        // index.
+        //
+        // Consider a deck with six slides ordered in two vertical stacks:
+        // 1.1    2.1
+        // 1.2    2.2
+        // 1.3    2.3
+        //
+        // If you're on slide 1.3 and navigate right, you will normally move
+        // from 1.3 -> 2.1. If "grid" is used, the same navigation takes you
+        // from 1.3 -> 2.3.
+        navigationMode: 'default',
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+        // Turns fragments on and off globally
+        fragments: true,
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: true,
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+        // Flags if we should show a help overlay when the question-mark
+        // key is pressed
+        help: true,
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+        // Global override for autolaying embedded media (video/audio/iframe)
+        // - null:   Media will only autoplay if data-autoplay is present
+        // - true:   All media will autoplay, regardless of individual setting
+        // - false:  No media will autoplay, regardless of individual setting
+        autoPlayMedia: null,
+        // Global override for preloading lazy-loaded iframes
+        // - null:   Iframes with data-src AND data-preload will be loaded when within
+        //           the viewDistance, iframes with only data-src will be loaded when visible
+        // - true:   All iframes with data-src will be loaded when within the viewDistance
+        // - false:  All iframes with data-src will be loaded only when visible
+        preloadIframes: null,
+        // Can be used to globally disable auto-animation
+        autoAnimate: true,
+        // Optionally provide a custom element matcher that will be
+        // used to dictate which elements we can animate between.
+        autoAnimateMatcher: null,
+        // Default settings for our auto-animate transitions, can be
+        // overridden per-slide or per-element via data arguments
+        autoAnimateEasing: 'ease',
+        autoAnimateDuration: 1.0,
+        autoAnimateUnmatched: true,
+        // CSS properties that can be auto-animated. Position & scale
+        // is matched separately so there's no need to include styles
+        // like top/right/bottom/left, width/height or margin.
+        autoAnimateStyles: ['opacity', 'color', 'background-color', 'padding', 'font-size', 'line-height', 'letter-spacing', 'border-width', 'border-color', 'border-radius', 'outline', 'outline-offset'],
+        // Controls automatic progression to the next slide
+        // - 0:      Auto-sliding only happens if the data-autoslide HTML attribute
+        //           is present on the current slide or fragment
+        // - 1+:     All slides will progress automatically at the given interval
+        // - false:  No auto-sliding, even if data-autoslide is present
+        autoSlide: 0,
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+        // Use this method for navigation when auto-sliding (defaults to navigateNext)
+        autoSlideMethod: null,
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+        // Opens links in an iframe preview overlay
+        // Add `data-preview-link` and `data-preview-link="false"` to customize each link
+        // individually
+        previewLinks: false,
+        // Exposes the reveal.js API through window.postMessage
+        postMessage: true,
+        // Dispatches all reveal.js events to the parent window through postMessage
+        postMessageEvents: false,
+        // Focuses body when page changes visibility to ensure keyboard shortcuts work
+        focusBodyOnPageVisibilityChange: true,
+        // Transition style
+        transition: 'none', // none/fade/slide/convex/concave/zoom
+        // Transition speed
+        transitionSpeed: 'default', // default/fast/slow
+        // Transition style for full page slide backgrounds
+        backgroundTransition: 'none', // none/fade/slide/convex/concave/zoom
+        // The maximum number of pages a single slide can expand onto when printing
+        // to PDF, unlimited by default
+        pdfMaxPagesPerSlide: Number.POSITIVE_INFINITY,
+        // Prints each fragment on a separate slide
+        pdfSeparateFragments: true,
+        // Offset used to reduce the height of content within exported PDF pages.
+        // This exists to account for environment differences based on how you
+        // print to PDF. CLI printing options, like phantomjs and wkpdf, can end
+        // on precisely the total height of the document whereas in-browser
+        // printing has to end one pixel before.
+        pdfPageHeightOffset: -1,
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+        // The display mode that will be used to show slides
+        display: 'block',
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000
+      });
+      // Override SPACE to play / pause the video
+      Reveal.addKeyBinding(
+        {
+          keyCode: 32,
+          key: 'SPACE',
+          description: 'Play / pause video'
+        },
+        () => {
+          var currentVideos = Reveal.getCurrentSlide().slideBackgroundContentElement.getElementsByTagName("video");
+          if (currentVideos.length > 0) {
+            if (currentVideos[0].paused == true) currentVideos[0].play();
+            else currentVideos[0].pause();
+          } else {
+            Reveal.next();
+          }
+        }
+      );
+    </script>
+<!-- html_tactile -->
+<style>
+  .reveal .controls { color: #E8C55A !important; }
+  .reveal .progress { color: #E8C55A !important; height: 4px; }
+  #plein-ecran {
+    position: fixed; top: 12px; right: 12px; z-index: 40;
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 1px solid rgba(232, 197, 90, 0.7); background: rgba(5, 7, 10, 0.55); color: #E8C55A;
+    display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;
+    opacity: 0.75; transition: opacity 0.2s;
+  }
+  #plein-ecran:hover, #plein-ecran:focus-visible { opacity: 1; outline: 2px solid #E8C55A; outline-offset: 2px; }
+  #plein-ecran svg { width: 22px; height: 22px; }
+  #tourner {
+    position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 40;
+    padding: 10px 16px; border-radius: 10px; background: rgba(11, 31, 75, 0.92); color: #F4F6F8;
+    border: 1px solid #E8C55A; font: 500 15px "Fira Sans", system-ui, sans-serif; text-align: center;
+    max-width: 90vw; transition: opacity 0.6s; pointer-events: none;
+  }
+  #tourner[hidden] { display: none; }
+  @media (hover: hover) { #tourner { display: none; } }
+</style>
+<button id="plein-ecran" type="button" aria-label="Plein écran" title="Plein écran (F)">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+    <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>
+  </svg>
+</button>
+<div id="tourner" hidden>Tournez le téléphone pour agrandir. Touchez à droite pour avancer, à gauche pour revenir.</div>
+<script>
+(function () {
+  // Toucher (ou cliquer) : à droite, étape suivante ; à gauche, étape précédente.
+  // Les flèches, les liens et le bouton plein écran gardent leur rôle.
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.controls, button, a, .progress')) return;
+    if (e.clientX >= window.innerWidth / 2) Reveal.next(); else Reveal.prev();
+  });
+
+  // Plein écran : bouton et touche F ; en paysage sur un téléphone quand le navigateur le permet.
+  var racine = document.documentElement;
+  var bouton = document.getElementById('plein-ecran');
+  var demande = racine.requestFullscreen || racine.webkitRequestFullscreen;
+  if (!demande) { bouton.hidden = true; }
+  bouton.addEventListener('click', function () {
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      return;
+    }
+    var p = demande.call(racine);
+    if (p && p.then && screen.orientation && screen.orientation.lock) {
+      p.then(function () { screen.orientation.lock('landscape').catch(function () {}); }).catch(function () {});
+    }
+  });
+
+  // Un téléphone en portrait : un rappel, quelques secondes.
+  var rappel = document.getElementById('tourner');
+  function verifier() {
+    var portrait = window.matchMedia('(orientation: portrait)').matches;
+    var tactile = window.matchMedia('(hover: none)').matches;
+    if (portrait && tactile) {
+      rappel.hidden = false; rappel.style.opacity = 1;
+      clearTimeout(verifier.t);
+      verifier.t = setTimeout(function () { rappel.style.opacity = 0; setTimeout(function () { rappel.hidden = true; }, 700); }, 5000);
+    } else { rappel.hidden = true; }
+  }
+  window.addEventListener('orientationchange', function () { setTimeout(verifier, 300); });
+  verifier();
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Atelier A2 – Analyse input-output</title>
+<link href="atelier_a2_input_output_assets/reveal.css" rel="stylesheet"/>
+<link href="atelier_a2_input_output_assets/black.css" rel="stylesheet"/>
+<!-- Theme used for syntax highlighting of code -->
+<!-- <link rel="stylesheet" href="lib/css/zenburn.css"> -->
+<link href="atelier_a2_input_output_assets/zenburn.css" rel="stylesheet"/>
+<!-- <link rel="stylesheet" href="index.css"> -->
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s00_edae1231b4e1da65.mp4" data-background-video-muted="">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s01_080e565989d2ff2f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s01_3b793f15b1b14502.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s01_1c3091fa4a14a2c0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s01_53c09ae395986edc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s01_d9e8a61894943eb9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s01_0ad39ebd93b0c3c9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s01_96955dc7b68589e1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s01_e3a6fda089fa4383.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s02_6fd9802a391390e2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s02_3b58b6901a1c03d2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s02_abf7885306a4e7a5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s02_fbc3748677cfa6dc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s02_39e85968e0988657.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s02_448fca1c6b70936e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s02_d115410bafc4b42a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s02_dff189d0526a677a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s03_68f8712aef414420.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s03_dfb3a8dd2c07456d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s03_8cfb0aa8756e9af3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s03_ff0abf4c86f4bf88.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s03_101d08654cc4677e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s03_d5030c142b913a03.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s03_a99b91a91603d29b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s03_4593e49a533a5448.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s03_34e00d64efc66e8c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s04_5a63a4e215d66438.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s05_305914857fab71b9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s05_b2e26bda1f726780.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s05_c416cd5d8c14e41a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s05_01edb95f9517dfe7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s05_fb818cd38a7a8661.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_83e32997ceda0598.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_abd1e894d903adad.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_5b63baf4db2a93ff.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_7f6e1547e323c27d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_21a117a080127a3e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_7b6c3c81bce69e5d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_6bd01a987eaaea9f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_63b26e96de7191a7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_43fbb4666e4a5abc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_a23b100597e81b3a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s06_4a4cc006ab80444f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s07_1c6edd32f2ecd470.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s07_5ae4e28cb8ac49c9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s08_fb9d8720800ac075.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s09_9d4268f91613bcf7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s09_67fa48d1d1c2b2c7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s09_a847f4c4f0bb270d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s09_27259f600d3f3b28.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s10_7bfc0b0d82cdb165.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s10_929d9d81d02506c3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s10_4679cd8de76acef9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s10_7cb9c1e14cd4e776.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s10_f7123476822ab31b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s10_5b40927b4bffdd3d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s10_c9624361e8d3b7ce.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s10_7eaf87a551df00d4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s11_ef323781fe731c45.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s11_01b5137474282a6d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s11_3e6804ec92747d6c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s12_307578b064206e29.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s12_9062455cde1df3e0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s13_147b1ff98127c0cd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s13_ae8ac149820ec288.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s13_a665f42ec152e1a7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s14_0f436db9f529be06.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s14_b5458391c3dbdccb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s14_e761b81281c03f94.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s14_110671c766d4fd93.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s14_a5f6f92a0ce57f5c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s15_acbde219d5249339.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s15_dfd442d59ae8ae1c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s15_15a888f4868436ff.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s16_20439a52e41b3b86.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s17_8bf71640c11ebd3a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s17_015e4aa0aed93cce.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s17_2f6fce274ebb9a86.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s17_c3ec61bce4da2578.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s18_b19b31cd168e0eaf.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s18_836a923208801ee1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s18_8528474bf464707f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s18_5a91d6bebd12fd68.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s19_a03f064ef9abb4c5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s19_5c24c4e360eb2c4f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s19_6e54c73d34baa212.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s20_a5f1c8836570631c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s21_a22dad36c51a1ae7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s21_ff196b47b87e6f07.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s21_fa557efe9b8629d6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s21_c935b273c881eec6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s21_2530a42d093081cc.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s22_e1e173c0a2acb33a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s22_c546cdad277f458a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s22_a2cfa22faffeb97b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s22_bf9b60035e993cda.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s22_2aed6310d26afe8c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s23_d45291f8f6b469ef.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s23_4ddffae954d1a167.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s23_a3eef2af2b1c1a68.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s24_305eaf574612e081.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s25_9ea99f69cde77664.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s25_4e651a09fb8a186a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s25_9fd2d7aa23cd5e21.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s25_121810c95c85e5f2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s25_c6934c558075877e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s26_cd541559dc402006.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s26_b5eb080c932be2d2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s26_195d2d572d07cbdd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s27_e0acb2b9cb5ac76a.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s27_70a3147c0880b1b9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s27_85c14c7478cd0de8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s27_76d402e8885499fb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s28_473932d41754f6db.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s28_a6c7e050b6c27ff5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s28_7594f371a2a6de08.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s28_569844143f7e26f9.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s28_c949202232e7ba25.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s28_abe623ec8285c2c7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s28_b370d819c6d4547d.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s29_e5c4558b5bde5d6e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s29_866d2f3c44368aa3.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s29_c949ba4c1b277b81.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s30_8251f43b92c2e77e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s31_5ae58e93c6067bdd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s31_c0f85312a619485b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s31_90ce4c8b7d36c8d7.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s31_7fc7d20c4e6228e0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s32_c0e052c8917720f8.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s32_d48ebab2f10a31fb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s32_170f433de48b7073.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s33_3841590a05148d14.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s34_143cfe1257e8f837.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s34_db452b92d0214a93.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s34_ee77afd025accb32.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s34_5695f0ceace876d5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s35_c2d46d55463d6aaa.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s35_e6cdd907e9f9e694.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s35_db3a055e42c8796c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s36_2cb2124dff8c1a5e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s36_de3e25ddb37fd955.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s36_afe6536d51b296d5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s36_1bf3babf938aa80b.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s36_6728fea821e867bf.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s36_50ccee35a2483b37.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s36_82a13239dc7c6fa5.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s37_1a9e57a32febc712.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s37_c708f5728b1351bb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s38_3df9aca1d7931894.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s39_6349759451e17543.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s39_78571ad5125aacb4.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s39_3c1652609726e5a1.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s39_83a78891e0a43869.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s39_da7aefa4b759d5fd.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s39_2779e484626a5706.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s39_e116c12a19c36afb.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s40_aa7ccb16bda5fa68.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s40_379070a7851a95e6.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s40_859f3602b34cf152.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s40_7b500585e2566e6f.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s40_879568ec171b2f7c.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s40_e208cd5e93a6fa55.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s41_813c38f5cda98e0e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s41_bc186d0c719ccd23.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s41_6faa732cc5635fbf.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s41_20bce52c3a1e568e.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s41_c5172fe4313b22d0.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s41_b203e7487cc511f2.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s42_0c1f74eb1456f636.mp4">
+</section>
+<section data-background-color="#05070a" data-background-size="contain" data-background-video="atelier_a2_input_output_assets/s43_8577b269f70c7c50.mp4">
+</section>
+</div>
+</div>
+<script src="atelier_a2_input_output_assets/reveal.js"></script>
+<script src="atelier_a2_input_output_assets/notes.js"></script>
+<!-- To include plugins, see: https://revealjs.com/plugins/ -->
+<!-- <script src="index.js"></script> -->
+<script>
+      Reveal.initialize({
+        // The "normal" size of the presentation, aspect ratio will
+        // be preserved when the presentation is scaled to fit different
+        // resolutions. Can be specified using percentage units.
+        width: '100%',
+        height: '100%',
+        // Factor of the display size that should remain empty around
+        // the content
+        margin: 0.04,
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+        maxScale: 2.0,
+        // Display presentation control arrows
+        controls: false,
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+        // Display a presentation progress bar
+        progress: false,
+        // Display the page number of the current slide
+        // - true:    Show slide number
+        // - false:   Hide slide number
+        //
+        // Can optionally be set as a string that specifies the number formatting:
+        // - "h.v":   Horizontal . vertical slide number (default)
+        // - "h/v":   Horizontal / vertical slide number
+        // - "c":   Flattened slide number
+        // - "c/t":   Flattened slide number / total slides
+        //
+        // Alternatively, you can provide a function that returns the slide
+        // number for the current slide. The function should take in a slide
+        // object and return an array with one string [slideNumber] or
+        // three strings [n1,delimiter,n2]. See #formatSlideNumber().
+        slideNumber: false,
+        // Can be used to limit the contexts in which the slide number appears
+        // - "all":      Always show the slide number
+        // - "print":    Only when printing to PDF
+        // - "speaker":  Only in the speaker view
+        showSlideNumber: 'all',
+        // Use 1 based indexing for # links to match slide number (default is zero
+        // based)
+        hashOneBasedIndex: false,
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: false,
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: false,
+        // Enable support for jump-to-slide navigation shortcuts
+        jumpToSlide: true,
+        // Push each slide change to the browser history.  Implies `hash: true`
+        history: false,
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+        // Optional function that blocks keyboard events when retuning false
+        //
+        // If you set this to 'focused', we will only capture keyboard events
+        // for embedded decks when they are in focus
+        keyboardCondition: null,
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+        // Enable the slide overview mode
+        overview: true,
+        // Vertical centering of slides
+        center: true,
+        // Enables touch navigation on devices with touch input
+        touch: true,
+        // Loop the presentation
+        loop: false,
+        // Change the presentation direction to be RTL
+        rtl: false,
+        // Changes the behavior of our navigation directions.
+        //
+        // "default"
+        // Left/right arrow keys step between horizontal slides, up/down
+        // arrow keys step between vertical slides. Space key steps through
+        // all slides (both horizontal and vertical).
+        //
+        // "linear"
+        // Removes the up/down arrows. Left/right arrows step through all
+        // slides (both horizontal and vertical).
+        //
+        // "grid"
+        // When this is enabled, stepping left/right from a vertical stack
+        // to an adjacent vertical stack will land you at the same vertical
+        // index.
+        //
+        // Consider a deck with six slides ordered in two vertical stacks:
+        // 1.1    2.1
+        // 1.2    2.2
+        // 1.3    2.3
+        //
+        // If you're on slide 1.3 and navigate right, you will normally move
+        // from 1.3 -> 2.1. If "grid" is used, the same navigation takes you
+        // from 1.3 -> 2.3.
+        navigationMode: 'default',
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+        // Turns fragments on and off globally
+        fragments: true,
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: true,
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+        // Flags if we should show a help overlay when the question-mark
+        // key is pressed
+        help: true,
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+        // Global override for autolaying embedded media (video/audio/iframe)
+        // - null:   Media will only autoplay if data-autoplay is present
+        // - true:   All media will autoplay, regardless of individual setting
+        // - false:  No media will autoplay, regardless of individual setting
+        autoPlayMedia: null,
+        // Global override for preloading lazy-loaded iframes
+        // - null:   Iframes with data-src AND data-preload will be loaded when within
+        //           the viewDistance, iframes with only data-src will be loaded when visible
+        // - true:   All iframes with data-src will be loaded when within the viewDistance
+        // - false:  All iframes with data-src will be loaded only when visible
+        preloadIframes: null,
+        // Can be used to globally disable auto-animation
+        autoAnimate: true,
+        // Optionally provide a custom element matcher that will be
+        // used to dictate which elements we can animate between.
+        autoAnimateMatcher: null,
+        // Default settings for our auto-animate transitions, can be
+        // overridden per-slide or per-element via data arguments
+        autoAnimateEasing: 'ease',
+        autoAnimateDuration: 1.0,
+        autoAnimateUnmatched: true,
+        // CSS properties that can be auto-animated. Position & scale
+        // is matched separately so there's no need to include styles
+        // like top/right/bottom/left, width/height or margin.
+        autoAnimateStyles: ['opacity', 'color', 'background-color', 'padding', 'font-size', 'line-height', 'letter-spacing', 'border-width', 'border-color', 'border-radius', 'outline', 'outline-offset'],
+        // Controls automatic progression to the next slide
+        // - 0:      Auto-sliding only happens if the data-autoslide HTML attribute
+        //           is present on the current slide or fragment
+        // - 1+:     All slides will progress automatically at the given interval
+        // - false:  No auto-sliding, even if data-autoslide is present
+        autoSlide: 0,
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+        // Use this method for navigation when auto-sliding (defaults to navigateNext)
+        autoSlideMethod: null,
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+        // Opens links in an iframe preview overlay
+        // Add `data-preview-link` and `data-preview-link="false"` to customize each link
+        // individually
+        previewLinks: false,
+        // Exposes the reveal.js API through window.postMessage
+        postMessage: true,
+        // Dispatches all reveal.js events to the parent window through postMessage
+        postMessageEvents: false,
+        // Focuses body when page changes visibility to ensure keyboard shortcuts work
+        focusBodyOnPageVisibilityChange: true,
+        // Transition style
+        transition: 'none', // none/fade/slide/convex/concave/zoom
+        // Transition speed
+        transitionSpeed: 'default', // default/fast/slow
+        // Transition style for full page slide backgrounds
+        backgroundTransition: 'none', // none/fade/slide/convex/concave/zoom
+        // The maximum number of pages a single slide can expand onto when printing
+        // to PDF, unlimited by default
+        pdfMaxPagesPerSlide: Number.POSITIVE_INFINITY,
+        // Prints each fragment on a separate slide
+        pdfSeparateFragments: true,
+        // Offset used to reduce the height of content within exported PDF pages.
+        // This exists to account for environment differences based on how you
+        // print to PDF. CLI printing options, like phantomjs and wkpdf, can end
+        // on precisely the total height of the document whereas in-browser
+        // printing has to end one pixel before.
+        pdfPageHeightOffset: -1,
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+        // The display mode that will be used to show slides
+        display: 'block',
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000
+      });
+      // Override SPACE to play / pause the video
+      Reveal.addKeyBinding(
+        {
+          keyCode: 32,
+          key: 'SPACE',
+          description: 'Play / pause video'
+        },
+        () => {
+          var currentVideos = Reveal.getCurrentSlide().slideBackgroundContentElement.getElementsByTagName("video");
+          if (currentVideos.length > 0) {
+            if (currentVideos[0].paused == true) currentVideos[0].play();
+            else currentVideos[0].pause();
+          } else {
+            Reveal.next();
+          }
+        }
+      );
+    </script>
+<!-- html_tactile -->
+<style>
+  .reveal .controls { color: #E8C55A !important; }
+  .reveal .progress { color: #E8C55A !important; height: 4px; }
+  #plein-ecran {
+    position: fixed; top: 12px; right: 12px; z-index: 40;
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 1px solid rgba(232, 197, 90, 0.7); background: rgba(5, 7, 10, 0.55); color: #E8C55A;
+    display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;
+    opacity: 0.75; transition: opacity 0.2s;
+  }
+  #plein-ecran:hover, #plein-ecran:focus-visible { opacity: 1; outline: 2px solid #E8C55A; outline-offset: 2px; }
+  #plein-ecran svg { width: 22px; height: 22px; }
+  #tourner {
+    position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 40;
+    padding: 10px 16px; border-radius: 10px; background: rgba(11, 31, 75, 0.92); color: #F4F6F8;
+    border: 1px solid #E8C55A; font: 500 15px "Fira Sans", system-ui, sans-serif; text-align: center;
+    max-width: 90vw; transition: opacity 0.6s; pointer-events: none;
+  }
+  #tourner[hidden] { display: none; }
+  @media (hover: hover) { #tourner { display: none; } }
+</style>
+<button id="plein-ecran" type="button" aria-label="Plein écran" title="Plein écran (F)">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+    <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>
+  </svg>
+</button>
+<div id="tourner" hidden>Tournez le téléphone pour agrandir. Touchez à droite pour avancer, à gauche pour revenir.</div>
+<script>
+(function () {
+  // Toucher (ou cliquer) : à droite, étape suivante ; à gauche, étape précédente.
+  // Les flèches, les liens et le bouton plein écran gardent leur rôle.
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.controls, button, a, .progress')) return;
+    if (e.clientX >= window.innerWidth / 2) Reveal.next(); else Reveal.prev();
+  });
+
+  // Plein écran : bouton et touche F ; en paysage sur un téléphone quand le navigateur le permet.
+  var racine = document.documentElement;
+  var bouton = document.getElementById('plein-ecran');
+  var demande = racine.requestFullscreen || racine.webkitRequestFullscreen;
+  if (!demande) { bouton.hidden = true; }
+  bouton.addEventListener('click', function () {
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      return;
+    }
+    var p = demande.call(racine);
+    if (p && p.then && screen.orientation && screen.orientation.lock) {
+      p.then(function () { screen.orientation.lock('landscape').catch(function () {}); }).catch(function () {});
+    }
+  });
+
+  // Un téléphone en portrait : un rappel, quelques secondes.
+  var rappel = document.getElementById('tourner');
+  function verifier() {
+    var portrait = window.matchMedia('(orientation: portrait)').matches;
+    var tactile = window.matchMedia('(hover: none)').matches;
+    if (portrait && tactile) {
+      rappel.hidden = false; rappel.style.opacity = 1;
+      clearTimeout(verifier.t);
+      verifier.t = setTimeout(function () { rappel.style.opacity = 0; setTimeout(function () { rappel.hidden = true; }, 700); }, 5000);
+    } else { rappel.hidden = true; }
+  }
+  window.addEventListener('orientationchange', function () { setTimeout(verifier, 300); });
+  verifier();
+})();
+</script>
+
+</body>
+</html>
