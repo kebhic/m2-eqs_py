@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Sept ateliers appliquent le langage aux modules de la maquette du M2 EQS. Chacun a un Beamer de 1 h 30 et une fiche de TP sur machine ; chacun suppose acquis les chapitres du cours de langage qu’il utilise. Ils prennent d’autres exemples que les chapitres du manuel : A1 et A2 prolongent le chapitre 2, A5 le chapitre 3, A6 le chapitre 4, A7 le chapitre 5 ; A3 et A4 sont nouveaux.">
 
 <title>Ateliers – M2 EQS · Python</title>
 <style>
@@ -30,20 +31,21 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./monogramme-petit.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-909f5665dc906fa6e6f843705520b516.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6b4a800c2cfc7d970a16067f25806a56.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-909f5665dc906fa6e6f843705520b516.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7f537555e85d979099ed792706140d7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-ef57b4dee4be2fdb4764f8bbcc157d36.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-7f537555e85d979099ed792706140d7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5e4259af2c0359eef3546d6958e15524.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-976863e8fac4528b0116c0a6d7a33b06.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5e4259af2c0359eef3546d6958e15524.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,9 +73,25 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Recherche"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<meta name="theme-color" content="#0B1F4B">
+<meta name="author" content="Hicham Kebieche">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Ateliers – M2 EQS · Python">
+<meta property="og:description" content="Sept ateliers appliquent le langage aux modules de la maquette du M2 EQS. Chacun a un Beamer de 1 h 30 et une fiche de TP sur machine ; chacun suppose acquis les chapitres du cours de langage qu’il utilise. Ils prennent d’autres exemples que les chapitres du manuel : A1 et A2 prolongent le chapitre 2, A5 le chapitre 3, A6 le chapitre 4, A7 le chapitre 5 ; A3 et A4 sont nouveaux.">
+<meta property="og:image" content="https://kebhic.github.io/m2-eqs_py/partage.png">
+<meta property="og:site_name" content="M2 EQS · Python">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Ateliers – M2 EQS · Python">
+<meta name="twitter:description" content="Sept ateliers appliquent le langage aux modules de la maquette du M2 EQS. Chacun a un Beamer de 1 h 30 et une fiche de TP sur machine ; chacun suppose acquis les chapitres du cours de langage qu’il utilise. Ils prennent d’autres exemples que les chapitres du manuel : A1 et A2 prolongent le chapitre 2, A5 le chapitre 3, A6 le chapitre 4, A7 le chapitre 5 ; A3 et A4 sont nouveaux.">
+<meta name="twitter:image" content="https://kebhic.github.io/m2-eqs_py/partage.png">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -241,10 +259,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./monogramme-petit.svg" alt="Accueil du site" class="navbar-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">M2 EQS · Python</span>
     </a>
@@ -255,10 +276,6 @@ ul.task-list li input[type="checkbox"] {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Accueil</span></a>
-  </li>  
   <li class="nav-item">
     <a class="nav-link" href="./programme.html"> 
 <span class="menu-text">Programme</span></a>
@@ -284,6 +301,18 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Mémoires</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./pdf/03_manuel/manuel/_book/manuel_v04.pdf"> <i class="bi bi-book" role="img">
+</i> 
+<span class="menu-text">Le livre (PDF)</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./enseignant.html"> <i class="bi bi-person" role="img">
+</i> 
+<span class="menu-text">L’enseignant</span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
   <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Basculer le mode sombre"><i class="bi"></i></a>
@@ -292,106 +321,129 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Ateliers</h1>
+            <p class="subtitle lead">Étape 3 sur 5 du semestre</p>
+                  <div>
+        <div class="description">
+          Sept ateliers appliquent le langage aux modules de la maquette du M2 EQS. Chacun a un Beamer de 1 h 30 et une fiche de TP sur machine ; chacun suppose acquis les chapitres du cours de langage qu’il utilise. Ils prennent d’autres exemples que les chapitres du manuel : A1 et A2 prolongent le chapitre 2, A5 le chapitre 3, A6 le chapitre 4, A7 le chapitre 5 ; A3 et A4 sont nouveaux.
+        </div>
+      </div>
+                </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Sur cette page</h2>
    
-  <ul>
+  <ul class="collapse">
   <li><a href="#les-ateliers" id="toc-les-ateliers" class="nav-link active" data-scroll-target="#les-ateliers">Les ateliers</a></li>
   <li><a href="#le-document-de-cadrage" id="toc-le-document-de-cadrage" class="nav-link" data-scroll-target="#le-document-de-cadrage">Le document de cadrage</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
-
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Ateliers</h1>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content">
 
 
 
-<div class="quarto-title-meta">
 
-    
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <!-- Page écrite par outils/site.py : ne pas la modifier. -->
-<p>Sept ateliers appliquent le langage aux modules de la maquette du M2 EQS. Chacun a un Beamer de 1 h 30 et une fiche de TP sur machine ; chacun suppose acquis les chapitres du cours de langage qu’il utilise. Ils prennent d’autres exemples que les chapitres du manuel : A1 et A2 prolongent le chapitre 2, A5 le chapitre 3, A6 le chapitre 4, A7 le chapitre 5 ; A3 et A4 sont nouveaux.</p>
 <section id="les-ateliers" class="level2">
 <h2 class="anchored" data-anchor-id="les-ateliers">Les ateliers</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Atelier A1 — Algèbre linéaire et matricielle</strong><br>Systèmes, valeurs propres, chaîne de Markov, Cholesky, SVD, conditionnement. Chapitres de langage : 6 à 9.</td>
-<td style="text-align: left;"><a href="pdf/02_applications/a1_algebre/atelier_a1_algebre_clair.pdf">clair</a> · <a href="pdf/02_applications/a1_algebre/atelier_a1_algebre_sombre.pdf">sombre</a> · <a href="animations/at_a1/atelier_a1_algebre.html">animé</a> · <a href="pdf/02_applications/a1_algebre/atelier_a1_algebre_tp.pdf">TP</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Atelier A2 — Analyse input-output</strong><br>Leontief, multiplicateurs, Ghosh, modèle des prix, TES 2020-2023 de l’ONS. Chapitres de langage : 6 à 8.</td>
-<td style="text-align: left;"><a href="pdf/02_applications/a2_input_output/atelier_a2_input_output_clair.pdf">clair</a> · <a href="pdf/02_applications/a2_input_output/atelier_a2_input_output_sombre.pdf">sombre</a> · <a href="animations/at_a2/atelier_a2_input_output.html">animé</a> · <a href="pdf/02_applications/a2_input_output/atelier_a2_input_output_tp.pdf">TP</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Atelier A3 — Statistique et probabilités</strong><br>Lois, simulation, estimation, tests, loi des grands nombres. Chapitres de langage : 6 à 9.</td>
-<td style="text-align: left;"><a href="pdf/02_applications/a3_stat_proba/atelier_a3_stat_proba_clair.pdf">clair</a> · <a href="pdf/02_applications/a3_stat_proba/atelier_a3_stat_proba_sombre.pdf">sombre</a> · <a href="animations/at_a3/atelier_a3_stat_proba.html">animé</a> · <a href="pdf/02_applications/a3_stat_proba/atelier_a3_stat_proba_tp.pdf">TP</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Atelier A4 — Micro, macro et finance</strong><br>Consommateur, marché et taxe, IS-LM, Solow, VAN et TRI. Chapitres de langage : 6, 8 et 9.</td>
-<td style="text-align: left;"><a href="pdf/02_applications/a4_micro_macro/atelier_a4_micro_macro_clair.pdf">clair</a> · <a href="pdf/02_applications/a4_micro_macro/atelier_a4_micro_macro_sombre.pdf">sombre</a> · <a href="animations/at_a4/atelier_a4_micro_macro.html">animé</a> · <a href="pdf/02_applications/a4_micro_macro/atelier_a4_micro_macro_tp.pdf">TP</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Atelier A5 — Analyse des données</strong><br>ACP, AFC et classification sur des données algériennes. Chapitres de langage : 6 à 8 et 11.</td>
-<td style="text-align: left;"><a href="pdf/02_applications/a5_analyse_donnees/atelier_a5_analyse_donnees_clair.pdf">clair</a> · <a href="pdf/02_applications/a5_analyse_donnees/atelier_a5_analyse_donnees_sombre.pdf">sombre</a> · <a href="animations/at_a5/atelier_a5_analyse_donnees.html">animé</a> · <a href="pdf/02_applications/a5_analyse_donnees/atelier_a5_analyse_donnees_tp.pdf">TP</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Atelier A6 — Économétrie</strong><br>Coupe transversale, séries temporelles et panels. Chapitres de langage : 6, 7 et 10.</td>
-<td style="text-align: left;"><a href="pdf/02_applications/a6_econometrie/atelier_a6_econometrie_clair.pdf">clair</a> · <a href="pdf/02_applications/a6_econometrie/atelier_a6_econometrie_sombre.pdf">sombre</a> · <a href="animations/at_a6/atelier_a6_econometrie.html">animé</a> · <a href="pdf/02_applications/a6_econometrie/atelier_a6_econometrie_tp.pdf">TP</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Atelier A7 — ML, DL et IA</strong><br>Descente de gradient, scoring, réseau à la main, série à régimes. Chapitres de langage : 6, 7, 11 et 12.</td>
-<td style="text-align: left;"><a href="pdf/02_applications/a7_apprentissage/atelier_a7_apprentissage_clair.pdf">clair</a> · <a href="pdf/02_applications/a7_apprentissage/atelier_a7_apprentissage_sombre.pdf">sombre</a> · <a href="animations/at_a7/atelier_a7_apprentissage.html">animé</a> · <a href="pdf/02_applications/a7_apprentissage/atelier_a7_apprentissage_tp.pdf">TP</a></td>
-</tr>
-</tbody>
-</table>
+<div class="supports">
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Atelier A1 — Algèbre linéaire et matricielle</span> <span class="support-desc">Systèmes, valeurs propres, chaîne de Markov, Cholesky, SVD, conditionnement. Chapitres de langage : 6 à 9.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/02_applications/a1_algebre/atelier_a1_algebre_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_applications/a1_algebre/atelier_a1_algebre_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/at_a1/atelier_a1_algebre.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/02_applications/a1_algebre/atelier_a1_algebre_tp.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Atelier A2 — Analyse input-output</span> <span class="support-desc">Leontief, multiplicateurs, Ghosh, modèle des prix, TES 2020-2023 de l’ONS. Chapitres de langage : 6 à 8.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/02_applications/a2_input_output/atelier_a2_input_output_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_applications/a2_input_output/atelier_a2_input_output_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/at_a2/atelier_a2_input_output.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/02_applications/a2_input_output/atelier_a2_input_output_tp.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Atelier A3 — Statistique et probabilités</span> <span class="support-desc">Lois, simulation, estimation, tests, loi des grands nombres. Chapitres de langage : 6 à 9.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/02_applications/a3_stat_proba/atelier_a3_stat_proba_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_applications/a3_stat_proba/atelier_a3_stat_proba_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/at_a3/atelier_a3_stat_proba.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/02_applications/a3_stat_proba/atelier_a3_stat_proba_tp.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Atelier A4 — Micro, macro et finance</span> <span class="support-desc">Consommateur, marché et taxe, IS-LM, Solow, VAN et TRI. Chapitres de langage : 6, 8 et 9.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/02_applications/a4_micro_macro/atelier_a4_micro_macro_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_applications/a4_micro_macro/atelier_a4_micro_macro_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/at_a4/atelier_a4_micro_macro.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/02_applications/a4_micro_macro/atelier_a4_micro_macro_tp.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Atelier A5 — Analyse des données</span> <span class="support-desc">ACP, AFC et classification sur des données algériennes. Chapitres de langage : 6 à 8 et 11.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/02_applications/a5_analyse_donnees/atelier_a5_analyse_donnees_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_applications/a5_analyse_donnees/atelier_a5_analyse_donnees_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/at_a5/atelier_a5_analyse_donnees.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/02_applications/a5_analyse_donnees/atelier_a5_analyse_donnees_tp.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Atelier A6 — Économétrie</span> <span class="support-desc">Coupe transversale, séries temporelles et panels. Chapitres de langage : 6, 7 et 10.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/02_applications/a6_econometrie/atelier_a6_econometrie_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_applications/a6_econometrie/atelier_a6_econometrie_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/at_a6/atelier_a6_econometrie.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/02_applications/a6_econometrie/atelier_a6_econometrie_tp.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Atelier A7 — ML, DL et IA</span> <span class="support-desc">Descente de gradient, scoring, réseau à la main, série à régimes. Chapitres de langage : 6, 7, 11 et 12.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/02_applications/a7_apprentissage/atelier_a7_apprentissage_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/02_applications/a7_apprentissage/atelier_a7_apprentissage_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/at_a7/atelier_a7_apprentissage.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/02_applications/a7_apprentissage/atelier_a7_apprentissage_tp.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+</div>
 </section>
 <section id="le-document-de-cadrage" class="level2">
 <h2 class="anchored" data-anchor-id="le-document-de-cadrage">Le document de cadrage</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Relation fondamentale</strong><br>Une seule formule pour l’économétrie, l’apprentissage automatique et le deep learning ; à lire avec les ateliers A6 et A7.</td>
-<td style="text-align: left;"><a href="pdf/02_applications/relation_fondamentale/relation_fondamentale.pdf">document</a></td>
-</tr>
-</tbody>
-</table>
+<div class="supports">
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Relation fondamentale</span> <span class="support-desc">Une seule formule pour l’économétrie, l’apprentissage automatique et le deep learning ; à lire avec les ateliers A6 et A7.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/02_applications/relation_fondamentale/relation_fondamentale.pdf" class="puce"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>document</a></p>
+</div>
+</div>
+</div>
+<nav class="suite" aria-label="Étapes du semestre"><a class="precedent" href="langage.html"><small>Étape précédente</small><strong>Langage Python</strong></a><a class="suivant" href="manuel.html"><small>Étape suivante</small><strong>Manuel</strong></a></nav>
 
 
 </section>
 
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Retour au sommet</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -477,7 +529,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/kebhic\.github\.io\/m2-eqs_py\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -491,6 +543,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -808,18 +865,19 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p><a class="signature" href="enseignant.html"><img src="monogramme-petit.svg" alt="" width="34" height="34"><span><strong>Hicham Kebieche</strong><br>Université Abderrahmane Mira de Béjaïa, FSECSG</span></a></p>
+</div>   
     <div class="nav-footer-center">
-<p>Hicham Kebieche — Université Abderrahmane Mira de Béjaïa, FSECSG — Année universitaire 2026-2027</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
     </div>
+    <div class="nav-footer-right">
+<p><span class="pied-droit">Master 2 EQS · Python<br>Année universitaire 2026-2027</span></p>
+</div>
   </div>
 </footer>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

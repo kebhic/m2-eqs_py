@@ -1,0 +1,1 @@
+Sitemap: https://kebhic.github.io/m2-eqs_py/sitemap.xml

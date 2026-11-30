@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Le manuel Programmation scientifique Python pour l’économiste quantitativiste et le statisticien : une introduction, cinq chapitres, une conclusion et trois annexes (glossaire, installation des bibliothèques, correspondance entre R et Python). Chaque chapitre a son Beamer et sa fiche de TD ; les corrigés sont à la fin du chapitre, dans le manuel. Le manuel est le support du travail personnel : chaque chapitre se lit sur deux semaines, dès que le cours a présenté ses bibliothèques (voir le programme).">
 
 <title>Manuel – M2 EQS · Python</title>
 <style>
@@ -30,20 +31,21 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./monogramme-petit.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-909f5665dc906fa6e6f843705520b516.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6b4a800c2cfc7d970a16067f25806a56.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-909f5665dc906fa6e6f843705520b516.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7f537555e85d979099ed792706140d7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-ef57b4dee4be2fdb4764f8bbcc157d36.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-7f537555e85d979099ed792706140d7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5e4259af2c0359eef3546d6958e15524.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-976863e8fac4528b0116c0a6d7a33b06.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5e4259af2c0359eef3546d6958e15524.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,9 +73,25 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Recherche"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<meta name="theme-color" content="#0B1F4B">
+<meta name="author" content="Hicham Kebieche">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Manuel – M2 EQS · Python">
+<meta property="og:description" content="Le manuel Programmation scientifique Python pour l’économiste quantitativiste et le statisticien : une introduction, cinq chapitres, une conclusion et trois annexes (glossaire, installation des bibliothèques, correspondance entre R et Python). Chaque chapitre a son Beamer et sa fiche de TD ; les corrigés sont à la fin du chapitre, dans le manuel. Le manuel est le support du travail personnel : chaque chapitre se lit sur deux semaines, dès que le cours a présenté ses bibliothèques (voir le programme).">
+<meta property="og:image" content="https://kebhic.github.io/m2-eqs_py/partage.png">
+<meta property="og:site_name" content="M2 EQS · Python">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Manuel – M2 EQS · Python">
+<meta name="twitter:description" content="Le manuel Programmation scientifique Python pour l’économiste quantitativiste et le statisticien : une introduction, cinq chapitres, une conclusion et trois annexes (glossaire, installation des bibliothèques, correspondance entre R et Python). Chaque chapitre a son Beamer et sa fiche de TD ; les corrigés sont à la fin du chapitre, dans le manuel. Le manuel est le support du travail personnel : chaque chapitre se lit sur deux semaines, dès que le cours a présenté ses bibliothèques (voir le programme).">
+<meta name="twitter:image" content="https://kebhic.github.io/m2-eqs_py/partage.png">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -241,10 +259,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./monogramme-petit.svg" alt="Accueil du site" class="navbar-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">M2 EQS · Python</span>
     </a>
@@ -255,10 +276,6 @@ ul.task-list li input[type="checkbox"] {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Accueil</span></a>
-  </li>  
   <li class="nav-item">
     <a class="nav-link" href="./programme.html"> 
 <span class="menu-text">Programme</span></a>
@@ -284,6 +301,18 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Mémoires</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./pdf/03_manuel/manuel/_book/manuel_v04.pdf"> <i class="bi bi-book" role="img">
+</i> 
+<span class="menu-text">Le livre (PDF)</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./enseignant.html"> <i class="bi bi-person" role="img">
+</i> 
+<span class="menu-text">L’enseignant</span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
   <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Basculer le mode sombre"><i class="bi"></i></a>
@@ -292,14 +321,36 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Manuel</h1>
+            <p class="subtitle lead">Étape 4 sur 5 du semestre</p>
+                  <div>
+        <div class="description">
+          Le manuel <em>Programmation scientifique Python pour l’économiste quantitativiste et le statisticien</em> : une introduction, cinq chapitres, une conclusion et trois annexes (glossaire, installation des bibliothèques, correspondance entre R et Python). Chaque chapitre a son Beamer et sa fiche de TD ; les corrigés sont à la fin du chapitre, dans le manuel. Le manuel est le support du travail personnel : chaque chapitre se lit sur deux semaines, dès que le cours a présenté ses bibliothèques (voir le programme).
+        </div>
+      </div>
+                </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Sur cette page</h2>
    
-  <ul>
+  <ul class="collapse">
   <li><a href="#le-manuel" id="toc-le-manuel" class="nav-link active" data-scroll-target="#le-manuel">Le manuel</a></li>
   <li><a href="#les-beamer" id="toc-les-beamer" class="nav-link" data-scroll-target="#les-beamer">Les Beamer</a></li>
   <li><a href="#les-fiches-de-td" id="toc-les-fiches-de-td" class="nav-link" data-scroll-target="#les-fiches-de-td">Les fiches de TD</a></li>
@@ -307,121 +358,130 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
-
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Manuel</h1>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content">
 
 
 
-<div class="quarto-title-meta">
 
-    
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <!-- Page écrite par outils/site.py : ne pas la modifier. -->
-<p>Le manuel <em>Programmation scientifique Python pour l’économiste quantitativiste et le statisticien</em> : une introduction, cinq chapitres, une conclusion et trois annexes (glossaire, installation des bibliothèques, correspondance entre R et Python). Chaque chapitre a son Beamer et sa fiche de TD ; les corrigés sont à la fin du chapitre, dans le manuel. Le manuel est le support du travail personnel : chaque chapitre se lit sur deux semaines, dès que le cours a présenté ses bibliothèques (voir le programme).</p>
 <section id="le-manuel" class="level2">
 <h2 class="anchored" data-anchor-id="le-manuel">Le manuel</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Manuel « Programmation scientifique Python »</strong><br>Cinq chapitres et leurs exercices corrigés ; en PDF.</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/manuel/_book/manuel_v04.pdf">PDF</a></td>
-</tr>
-</tbody>
-</table>
+<div class="supports">
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Manuel « Programmation scientifique Python »</span> <span class="support-desc">Cinq chapitres et leurs exercices corrigés ; en PDF.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/manuel/_book/manuel_v04.pdf" class="puce"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>PDF</a></p>
+</div>
+</div>
+</div>
 </section>
 <section id="les-beamer" class="level2">
 <h2 class="anchored" data-anchor-id="les-beamer">Les Beamer</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Introduction</strong><br>Cours C1 : le cours, la méthode, la reproductibilité.</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_introduction_clair.pdf">clair</a> · <a href="pdf/03_manuel/beamer/beamer_introduction_sombre.pdf">sombre</a> · <a href="animations/man_intro/beamer_introduction.html">animé</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 1 — Fondements de la programmation avec Python</strong><br>Travail personnel, semaines 6 et 7, puis 10.</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_chapitre_1_clair.pdf">clair</a> · <a href="pdf/03_manuel/beamer/beamer_chapitre_1_sombre.pdf">sombre</a> · <a href="animations/man_ch1/beamer_chapitre_1.html">animé</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 2 — Algèbre linéaire numérique et analyse input-output</strong><br>Travail personnel, semaines 10 et 11.</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_chapitre_2_clair.pdf">clair</a> · <a href="pdf/03_manuel/beamer/beamer_chapitre_2_sombre.pdf">sombre</a> · <a href="animations/man_ch2/beamer_chapitre_2.html">animé</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 3 — Analyse des données multidimensionnelles</strong><br>Travail personnel, semaines 12 et 13.</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_chapitre_3_clair.pdf">clair</a> · <a href="pdf/03_manuel/beamer/beamer_chapitre_3_sombre.pdf">sombre</a> · <a href="animations/man_ch3/beamer_chapitre_3.html">animé</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 4 — Économétrie sous Python</strong><br>Travail personnel, semaines 11 et 12.</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_chapitre_4_clair.pdf">clair</a> · <a href="pdf/03_manuel/beamer/beamer_chapitre_4_sombre.pdf">sombre</a> · <a href="animations/man_ch4/beamer_chapitre_4.html">animé</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 5 — Machine learning, deep learning et intelligence artificielle</strong><br>Travail personnel, semaines 13 et 14.</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_chapitre_5_clair.pdf">clair</a> · <a href="pdf/03_manuel/beamer/beamer_chapitre_5_sombre.pdf">sombre</a> · <a href="animations/man_ch5/beamer_chapitre_5.html">animé</a></td>
-</tr>
-</tbody>
-</table>
+<div class="supports">
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Introduction</span> <span class="support-desc">Cours C1 : le cours, la méthode, la reproductibilité.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/beamer/beamer_introduction_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/03_manuel/beamer/beamer_introduction_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/man_intro/beamer_introduction.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 1 — Fondements de la programmation avec Python</span> <span class="support-desc">Travail personnel, semaines 6 et 7, puis 10.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/beamer/beamer_chapitre_1_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/03_manuel/beamer/beamer_chapitre_1_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/man_ch1/beamer_chapitre_1.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 2 — Algèbre linéaire numérique et analyse input-output</span> <span class="support-desc">Travail personnel, semaines 10 et 11.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/beamer/beamer_chapitre_2_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/03_manuel/beamer/beamer_chapitre_2_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/man_ch2/beamer_chapitre_2.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 3 — Analyse des données multidimensionnelles</span> <span class="support-desc">Travail personnel, semaines 12 et 13.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/beamer/beamer_chapitre_3_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/03_manuel/beamer/beamer_chapitre_3_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/man_ch3/beamer_chapitre_3.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 4 — Économétrie sous Python</span> <span class="support-desc">Travail personnel, semaines 11 et 12.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/beamer/beamer_chapitre_4_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/03_manuel/beamer/beamer_chapitre_4_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/man_ch4/beamer_chapitre_4.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 5 — Machine learning, deep learning et intelligence artificielle</span> <span class="support-desc">Travail personnel, semaines 13 et 14.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/beamer/beamer_chapitre_5_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/03_manuel/beamer/beamer_chapitre_5_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/man_ch5/beamer_chapitre_5.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a></p>
+</div>
+</div>
+</div>
 </section>
 <section id="les-fiches-de-td" class="level2">
 <h2 class="anchored" data-anchor-id="les-fiches-de-td">Les fiches de TD</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Fiche du chapitre 1</strong><br>Fondements de la programmation avec Python</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/td/td_chapitre_1.pdf">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Fiche du chapitre 2</strong><br>Algèbre linéaire numérique et analyse input-output</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/td/td_chapitre_2.pdf">fiche</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Fiche du chapitre 3</strong><br>Analyse des données multidimensionnelles</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/td/td_chapitre_3.pdf">fiche</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Fiche du chapitre 4</strong><br>Économétrie sous Python</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/td/td_chapitre_4.pdf">fiche</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Fiche du chapitre 5</strong><br>Machine learning, deep learning et intelligence artificielle</td>
-<td style="text-align: left;"><a href="pdf/03_manuel/td/td_chapitre_5.pdf">fiche</a></td>
-</tr>
-</tbody>
-</table>
+<div class="supports">
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Fiche du chapitre 1</span> <span class="support-desc">Fondements de la programmation avec Python</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/td/td_chapitre_1.pdf" class="puce"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>fiche</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Fiche du chapitre 2</span> <span class="support-desc">Algèbre linéaire numérique et analyse input-output</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/td/td_chapitre_2.pdf" class="puce"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>fiche</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Fiche du chapitre 3</span> <span class="support-desc">Analyse des données multidimensionnelles</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/td/td_chapitre_3.pdf" class="puce"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>fiche</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Fiche du chapitre 4</span> <span class="support-desc">Économétrie sous Python</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/td/td_chapitre_4.pdf" class="puce"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>fiche</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Fiche du chapitre 5</span> <span class="support-desc">Machine learning, deep learning et intelligence artificielle</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/03_manuel/td/td_chapitre_5.pdf" class="puce"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>fiche</a></p>
+</div>
+</div>
+</div>
+<nav class="suite" aria-label="Étapes du semestre"><a class="precedent" href="applications.html"><small>Étape précédente</small><strong>Ateliers</strong></a><a class="suivant" href="memoires.html"><small>Étape suivante</small><strong>Mémoires</strong></a></nav>
 
 
 </section>
 
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Retour au sommet</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -507,7 +567,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/kebhic\.github\.io\/m2-eqs_py\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -521,6 +581,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -838,18 +903,19 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p><a class="signature" href="enseignant.html"><img src="monogramme-petit.svg" alt="" width="34" height="34"><span><strong>Hicham Kebieche</strong><br>Université Abderrahmane Mira de Béjaïa, FSECSG</span></a></p>
+</div>   
     <div class="nav-footer-center">
-<p>Hicham Kebieche — Université Abderrahmane Mira de Béjaïa, FSECSG — Année universitaire 2026-2027</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
     </div>
+    <div class="nav-footer-right">
+<p><span class="pied-droit">Master 2 EQS · Python<br>Année universitaire 2026-2027</span></p>
+</div>
   </div>
 </footer>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

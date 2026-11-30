@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Le cours de langage, de la base aux bibliothèques, en douze chapitres de 1 h 30. Les chapitres 1 à 5 n’utilisent que Python et sa bibliothèque standard ; les chapitres 6 à 12 présentent chacun une bibliothèque, qui n’est jamais utilisée avant. Chaque chapitre a son Beamer et sa fiche de TP (1 h 30 sur machine, résultats attendus en dernière page).">
 
 <title>Langage Python – M2 EQS · Python</title>
 <style>
@@ -30,20 +31,21 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./monogramme-petit.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-909f5665dc906fa6e6f843705520b516.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6b4a800c2cfc7d970a16067f25806a56.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-909f5665dc906fa6e6f843705520b516.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7f537555e85d979099ed792706140d7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-ef57b4dee4be2fdb4764f8bbcc157d36.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-7f537555e85d979099ed792706140d7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5e4259af2c0359eef3546d6958e15524.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-976863e8fac4528b0116c0a6d7a33b06.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5e4259af2c0359eef3546d6958e15524.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,9 +73,25 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Recherche"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<meta name="theme-color" content="#0B1F4B">
+<meta name="author" content="Hicham Kebieche">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Langage Python – M2 EQS · Python">
+<meta property="og:description" content="Le cours de langage, de la base aux bibliothèques, en douze chapitres de 1 h 30. Les chapitres 1 à 5 n’utilisent que Python et sa bibliothèque standard ; les chapitres 6 à 12 présentent chacun une bibliothèque, qui n’est jamais utilisée avant. Chaque chapitre a son Beamer et sa fiche de TP (1 h 30 sur machine, résultats attendus en dernière page).">
+<meta property="og:image" content="https://kebhic.github.io/m2-eqs_py/partage.png">
+<meta property="og:site_name" content="M2 EQS · Python">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Langage Python – M2 EQS · Python">
+<meta name="twitter:description" content="Le cours de langage, de la base aux bibliothèques, en douze chapitres de 1 h 30. Les chapitres 1 à 5 n’utilisent que Python et sa bibliothèque standard ; les chapitres 6 à 12 présentent chacun une bibliothèque, qui n’est jamais utilisée avant. Chaque chapitre a son Beamer et sa fiche de TP (1 h 30 sur machine, résultats attendus en dernière page).">
+<meta name="twitter:image" content="https://kebhic.github.io/m2-eqs_py/partage.png">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -241,10 +259,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./monogramme-petit.svg" alt="Accueil du site" class="navbar-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">M2 EQS · Python</span>
     </a>
@@ -255,10 +276,6 @@ ul.task-list li input[type="checkbox"] {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Accueil</span></a>
-  </li>  
   <li class="nav-item">
     <a class="nav-link" href="./programme.html"> 
 <span class="menu-text">Programme</span></a>
@@ -284,6 +301,18 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Mémoires</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./pdf/03_manuel/manuel/_book/manuel_v04.pdf"> <i class="bi bi-book" role="img">
+</i> 
+<span class="menu-text">Le livre (PDF)</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./enseignant.html"> <i class="bi bi-person" role="img">
+</i> 
+<span class="menu-text">L’enseignant</span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
   <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Basculer le mode sombre"><i class="bi"></i></a>
@@ -292,14 +321,36 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Langage Python</h1>
+            <p class="subtitle lead">Étape 2 sur 5 du semestre</p>
+                  <div>
+        <div class="description">
+          Le cours de langage, de la base aux bibliothèques, en douze chapitres de 1 h 30. Les chapitres 1 à 5 n’utilisent que Python et sa bibliothèque standard ; les chapitres 6 à 12 présentent chacun une bibliothèque, qui n’est jamais utilisée avant. Chaque chapitre a son Beamer et sa fiche de TP (1 h 30 sur machine, résultats attendus en dernière page).
+        </div>
+      </div>
+                </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Sur cette page</h2>
    
-  <ul>
+  <ul class="collapse">
   <li><a href="#le-polycopié-et-les-fiches" id="toc-le-polycopié-et-les-fiches" class="nav-link active" data-scroll-target="#le-polycopié-et-les-fiches">Le polycopié et les fiches</a></li>
   <li><a href="#python-de-base-chapitres-1-à-5" id="toc-python-de-base-chapitres-1-à-5" class="nav-link" data-scroll-target="#python-de-base-chapitres-1-à-5">Python de base (chapitres 1 à 5)</a></li>
   <li><a href="#les-bibliothèques-chapitres-6-à-12" id="toc-les-bibliothèques-chapitres-6-à-12" class="nav-link" data-scroll-target="#les-bibliothèques-chapitres-6-à-12">Les bibliothèques (chapitres 6 à 12)</a></li>
@@ -307,129 +358,146 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
-
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Langage Python</h1>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content">
 
 
 
-<div class="quarto-title-meta">
 
-    
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <!-- Page écrite par outils/site.py : ne pas la modifier. -->
-<p>Le cours de langage, de la base aux bibliothèques, en douze chapitres de 1 h 30. Les chapitres 1 à 5 n’utilisent que Python et sa bibliothèque standard ; les chapitres 6 à 12 présentent chacun une bibliothèque, qui n’est jamais utilisée avant. Chaque chapitre a son Beamer et sa fiche de TP (1 h 30 sur machine, résultats attendus en dernière page).</p>
 <section id="le-polycopié-et-les-fiches" class="level2">
 <h2 class="anchored" data-anchor-id="le-polycopié-et-les-fiches">Le polycopié et les fiches</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Polycopié du cours de langage</strong><br>Les douze chapitres, les exercices et leurs corrigés.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/polycopie/langage_python_polycopie.pdf">polycopié</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Fiches des bibliothèques</strong><br>Pour chaque bibliothèque : histoire, auteurs, inspirations, versions, installation, importation et configuration.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/fiches_bibliotheques/fiches_bibliotheques.pdf">fiches</a></td>
-</tr>
-</tbody>
-</table>
+<div class="supports">
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Polycopié du cours de langage</span> <span class="support-desc">Les douze chapitres, les exercices et leurs corrigés.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/polycopie/langage_python_polycopie.pdf" class="puce"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>polycopié</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Fiches des bibliothèques</span> <span class="support-desc">Pour chaque bibliothèque : histoire, auteurs, inspirations, versions, installation, importation et configuration.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/fiches_bibliotheques/fiches_bibliotheques.pdf" class="puce"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>fiches</a></p>
+</div>
+</div>
+</div>
 </section>
 <section id="python-de-base-chapitres-1-à-5" class="level2">
 <h2 class="anchored" data-anchor-id="python-de-base-chapitres-1-à-5">Python de base (chapitres 1 à 5)</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 1 — Installer Python, premiers pas et syntaxe</strong><br>L’environnement du cours, la console, les premiers calculs, les règles d’écriture.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch01/python_ch01_installer_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch01/python_ch01_installer_sombre.pdf">sombre</a> · <a href="animations/py_ch01/python_ch01_installer.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp01.pdf">TP</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 2 — Nombres, flottants et module math</strong><br>Entiers exacts, flottants arrondis ; annuité, second degré, cycles d’un AR(2).</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch02/python_ch02_nombres_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch02/python_ch02_nombres_sombre.pdf">sombre</a> · <a href="animations/py_ch02/python_ch02_nombres.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp02.pdf">TP</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 3 — Chaînes, listes et tuples</strong><br>L’indexation à partir de 0 ; statistique descriptive à la main, Gini et Lorenz.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch03/python_ch03_sequences_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch03/python_ch03_sequences_sombre.pdf">sombre</a> · <a href="animations/py_ch03/python_ch03_sequences.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp03.pdf">TP</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 4 — Conditions, dictionnaires et ensembles</strong><br>Décider avec <code>if</code>, ranger par nom, compter ; lois discrètes et dénombrement.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch04/python_ch04_conditions_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch04/python_ch04_conditions_sombre.pdf">sombre</a> · <a href="animations/py_ch04/python_ch04_conditions.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp04.pdf">TP</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 5 — Boucles, fonctions, classes, fichiers et exceptions</strong><br>Bissection, Newton, cobweb, Simpson, IS-LM ; lire un fichier de l’ONS.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch05/python_ch05_fonctions_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch05/python_ch05_fonctions_sombre.pdf">sombre</a> · <a href="animations/py_ch05/python_ch05_fonctions.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp05.pdf">TP</a></td>
-</tr>
-</tbody>
-</table>
+<div class="supports">
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 1 — Installer Python, premiers pas et syntaxe</span> <span class="support-desc">L’environnement du cours, la console, les premiers calculs, les règles d’écriture.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch01/python_ch01_installer_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch01/python_ch01_installer_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch01/python_ch01_installer.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp01.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 2 — Nombres, flottants et module math</span> <span class="support-desc">Entiers exacts, flottants arrondis ; annuité, second degré, cycles d’un AR(2).</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch02/python_ch02_nombres_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch02/python_ch02_nombres_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch02/python_ch02_nombres.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp02.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 3 — Chaînes, listes et tuples</span> <span class="support-desc">L’indexation à partir de 0 ; statistique descriptive à la main, Gini et Lorenz.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch03/python_ch03_sequences_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch03/python_ch03_sequences_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch03/python_ch03_sequences.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp03.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 4 — Conditions, dictionnaires et ensembles</span> <span class="support-desc">Décider avec <code>if</code>, ranger par nom, compter ; lois discrètes et dénombrement.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch04/python_ch04_conditions_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch04/python_ch04_conditions_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch04/python_ch04_conditions.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp04.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 5 — Boucles, fonctions, classes, fichiers et exceptions</span> <span class="support-desc">Bissection, Newton, cobweb, Simpson, IS-LM ; lire un fichier de l’ONS.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch05/python_ch05_fonctions_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch05/python_ch05_fonctions_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch05/python_ch05_fonctions.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp05.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+</div>
 </section>
 <section id="les-bibliothèques-chapitres-6-à-12" class="level2">
 <h2 class="anchored" data-anchor-id="les-bibliothèques-chapitres-6-à-12">Les bibliothèques (chapitres 6 à 12)</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Support</th>
-<th style="text-align: left;">Fichiers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 6 — NumPy : tableaux et calcul vectorisé</strong><br>Le <code>ndarray</code>, le calcul sans boucle, le hasard reproductible, le modèle de Leontief.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch06/python_ch06_numpy_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch06/python_ch06_numpy_sombre.pdf">sombre</a> · <a href="animations/py_ch06/python_ch06_numpy.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp06.pdf">TP</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 7 — pandas : tableaux de données et séries temporelles</strong><br><code>Series</code> et <code>DataFrame</code> ; lire, sélectionner, grouper, fusionner ; WDI, RGPH 2008, TES.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch07/python_ch07_pandas_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch07/python_ch07_pandas_sombre.pdf">sombre</a> · <a href="animations/py_ch07/python_ch07_pandas.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp07.pdf">TP</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 8 — Matplotlib et Seaborn : tracer et enregistrer</strong><br>La figure et le repère ; Phillips, Lorenz, Brent ; les graphiques statistiques.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch08/python_ch08_graphiques_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch08/python_ch08_graphiques_sombre.pdf">sombre</a> · <a href="animations/py_ch08/python_ch08_graphiques.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp08.pdf">TP</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 9 — SciPy : optimiser, intégrer, tester</strong><br>Le producteur et le consommateur, les intégrales, les lois et les tests.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch09/python_ch09_scipy_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch09/python_ch09_scipy_sombre.pdf">sombre</a> · <a href="animations/py_ch09/python_ch09_scipy.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp09.pdf">TP</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 10 — statsmodels : régression, logit et séries temporelles</strong><br>Les moindres carrés, les formules, les tests, le logit, l’ARIMA.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch10/python_ch10_statsmodels_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch10/python_ch10_statsmodels_sombre.pdf">sombre</a> · <a href="animations/py_ch10/python_ch10_statsmodels.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp10.pdf">TP</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Chapitre 11 — scikit-learn : apprendre et prévoir</strong><br><code>fit</code> et <code>predict</code>, l’erreur hors échantillon, la validation croisée, la régularisation.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch11/python_ch11_sklearn_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch11/python_ch11_sklearn_sombre.pdf">sombre</a> · <a href="animations/py_ch11/python_ch11_sklearn.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp11.pdf">TP</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Chapitre 12 — PyTorch : tenseurs, gradients et réseaux de neurones</strong><br>Le tenseur, le gradient automatique, la descente de gradient, un premier réseau.</td>
-<td style="text-align: left;"><a href="pdf/01_langage_python/ch12/python_ch12_pytorch_clair.pdf">clair</a> · <a href="pdf/01_langage_python/ch12/python_ch12_pytorch_sombre.pdf">sombre</a> · <a href="animations/py_ch12/python_ch12_pytorch.html">animé</a> · <a href="pdf/01_langage_python/tp/python_tp12.pdf">TP</a></td>
-</tr>
-</tbody>
-</table>
+<div class="supports">
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 6 — NumPy : tableaux et calcul vectorisé</span> <span class="support-desc">Le <code>ndarray</code>, le calcul sans boucle, le hasard reproductible, le modèle de Leontief.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch06/python_ch06_numpy_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch06/python_ch06_numpy_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch06/python_ch06_numpy.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp06.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 7 — pandas : tableaux de données et séries temporelles</span> <span class="support-desc"><code>Series</code> et <code>DataFrame</code> ; lire, sélectionner, grouper, fusionner ; WDI, RGPH 2008, TES.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch07/python_ch07_pandas_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch07/python_ch07_pandas_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch07/python_ch07_pandas.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp07.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 8 — Matplotlib et Seaborn : tracer et enregistrer</span> <span class="support-desc">La figure et le repère ; Phillips, Lorenz, Brent ; les graphiques statistiques.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch08/python_ch08_graphiques_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch08/python_ch08_graphiques_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch08/python_ch08_graphiques.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp08.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 9 — SciPy : optimiser, intégrer, tester</span> <span class="support-desc">Le producteur et le consommateur, les intégrales, les lois et les tests.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch09/python_ch09_scipy_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch09/python_ch09_scipy_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch09/python_ch09_scipy.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp09.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 10 — statsmodels : régression, logit et séries temporelles</span> <span class="support-desc">Les moindres carrés, les formules, les tests, le logit, l’ARIMA.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch10/python_ch10_statsmodels_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch10/python_ch10_statsmodels_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch10/python_ch10_statsmodels.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp10.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 11 — scikit-learn : apprendre et prévoir</span> <span class="support-desc"><code>fit</code> et <code>predict</code>, l’erreur hors échantillon, la validation croisée, la régularisation.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch11/python_ch11_sklearn_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch11/python_ch11_sklearn_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch11/python_ch11_sklearn.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp11.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+<div class="support">
+<div class="support-texte">
+<p><span class="support-titre">Chapitre 12 — PyTorch : tenseurs, gradients et réseaux de neurones</span> <span class="support-desc">Le tenseur, le gradient automatique, la descente de gradient, un premier réseau.</span></p>
+</div>
+<div class="support-liens">
+<p><a href="pdf/01_langage_python/ch12/python_ch12_pytorch_clair.pdf" class="puce"><i class="bi bi-sun" aria-hidden="true"></i>clair</a> <a href="pdf/01_langage_python/ch12/python_ch12_pytorch_sombre.pdf" class="puce"><i class="bi bi-moon-stars" aria-hidden="true"></i>sombre</a> <a href="animations/py_ch12/python_ch12_pytorch.html" class="puce puce-anime"><i class="bi bi-play-circle-fill" aria-hidden="true"></i>animé</a> <a href="pdf/01_langage_python/tp/python_tp12.pdf" class="puce"><i class="bi bi-pc-display" aria-hidden="true"></i>TP</a></p>
+</div>
+</div>
+</div>
+<nav class="suite" aria-label="Étapes du semestre"><a class="precedent" href="environnement.html"><small>Étape précédente</small><strong>Environnement</strong></a><a class="suivant" href="applications.html"><small>Étape suivante</small><strong>Ateliers</strong></a></nav>
 
 
 </section>
 
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Retour au sommet</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -515,7 +583,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/kebhic\.github\.io\/m2-eqs_py\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -529,6 +597,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -846,18 +919,19 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p><a class="signature" href="enseignant.html"><img src="monogramme-petit.svg" alt="" width="34" height="34"><span><strong>Hicham Kebieche</strong><br>Université Abderrahmane Mira de Béjaïa, FSECSG</span></a></p>
+</div>   
     <div class="nav-footer-center">
-<p>Hicham Kebieche — Université Abderrahmane Mira de Béjaïa, FSECSG — Année universitaire 2026-2027</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
     </div>
+    <div class="nav-footer-right">
+<p><span class="pied-droit">Master 2 EQS · Python<br>Année universitaire 2026-2027</span></p>
+</div>
   </div>
 </footer>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
