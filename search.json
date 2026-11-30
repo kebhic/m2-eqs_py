@@ -1,0 +1,170 @@
+[
+  {
+    "objectID": "programme.html",
+    "href": "programme.html",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Le parcours du semestre, séance par séance : le support, sa durée, ce qu’il faut préparer. Le module « Programmation scientifique Python » a trois fils : le cours de langage (douze chapitres), les sept ateliers d’application et le manuel. Une règle fixe l’ordre : aucune bibliothèque n’est utilisée avant le chapitre du cours de langage qui la présente. Chaque atelier vient donc après les chapitres de langage dont il a besoin. Les mémoires se lancent en parallèle, dès les premières semaines.\nCalendrier. Quinze semaines. Chaque semaine, une séance de cours de 1 h 30 (C1 à C15) et une séance de TP de 1 h 30 sur machine (TP1 à TP15), soit 22 h 30 de cours et 22 h 30 de TP. Dans une semaine, le cours précède le TP : le TP applique le cours de la semaine.\n\nLe cours suit le cours de langage, un chapitre par semaine, puis l’atelier A3 et les projets.\nLe TP fait d’abord la fiche du chapitre de la semaine (chapitres 1 à 7), puis, une fois les bibliothèques présentées, un atelier par semaine : on suit le Beamer de l’atelier sur machine, en tapant le code.\nLe travail personnel reprend ce qui ne tient pas dans les séances : les fiches de TP des chapitres 8 à 12, les fiches des ateliers, la lecture du manuel avec ses Beamer et ses fiches de TD.\n\nLes Beamer existent en deux thèmes : on projette _clair.pdf (salle éclairée) ou _sombre.pdf. Les chemins partent du dossier python_eqs_v04/. Chaque Beamer a aussi sa présentation animée, à rendre une fois : 05_animations/&lt;projet&gt;/export/&lt;nom&gt;.html (voir 05_animations/LISEZMOI.md).\n\n\n\n\n\n\n\n\n\n\nÀ faire\nSupport\nDurée\n\n\n\n\nInstaller Python 3.15.2 et VS Code, créer l’environnement .venv\nguide_vscode.pdf\n1 h à 2 h\n\n\nou installer Python 3.12 et Spyder (voie conda)\nguide_spyder.pdf\n1 h à 2 h\n\n\nLire l’avant-propos et l’introduction du manuel\nmanuel_v04.pdf\n30 min\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSem.\nSéance\nContenu\nSupport\nDurée\nÀ préparer\n\n\n\n\n1\nC1\nIntroduction : le cours, la méthode, la reproductibilité\nbeamer_introduction_clair.pdf\n1 h 30\nUn des deux guides d’installation\n\n\n1\nTP1\nInstallation vérifiée, premiers pas dans l’IDE\nguide_vscode_beamer_clair.pdf (ou Spyder)\n1 h 30\nPython installé\n\n\n2\nC2\nLangage, chapitre 1 : installer Python, premiers pas et syntaxe\npython_ch01_installer_clair.pdf\n1 h 30\nPolycopié, chapitre 1\n\n\n2\nTP2\nFiche du chapitre 1\npython_tp01.pdf\n1 h 30\nCours C2\n\n\n3\nC3\nLangage, chapitre 2 : nombres, flottants et module math\npython_ch02_nombres_clair.pdf\n1 h 30\nPolycopié, chapitre 2\n\n\n3\nTP3\nFiche du chapitre 2\npython_tp02.pdf\n1 h 30\nCours C3\n\n\n4\nC4\nLangage, chapitre 3 : chaînes, listes et tuples\npython_ch03_sequences_clair.pdf\n1 h 30\nPolycopié, chapitre 3\n\n\n4\nTP4\nFiche du chapitre 3\npython_tp03.pdf\n1 h 30\nCours C4\n\n\n5\nC5\nLangage, chapitre 4 : conditions, dictionnaires et ensembles\npython_ch04_conditions_clair.pdf\n1 h 30\nPolycopié, chapitre 4\n\n\n5\nTP5\nFiche du chapitre 4\npython_tp04.pdf\n1 h 30\nCours C5\n\n\n6\nC6\nLangage, chapitre 5 : boucles, fonctions, classes, fichiers et exceptions\npython_ch05_fonctions_clair.pdf\n1 h 30\nPolycopié, chapitre 5\n\n\n6\nTP6\nFiche du chapitre 5\npython_tp05.pdf\n1 h 30\nCours C6\n\n\n7\nC7\nLangage, chapitre 6 : NumPy\npython_ch06_numpy_clair.pdf\n1 h 30\nFiche de NumPy, dans fiches_bibliotheques.pdf\n\n\n7\nTP7\nFiche du chapitre 6\npython_tp06.pdf\n1 h 30\nCours C7\n\n\n8\nC8\nLangage, chapitre 7 : pandas\npython_ch07_pandas_clair.pdf\n1 h 30\nFiche de pandas\n\n\n8\nTP8\nFiche du chapitre 7\npython_tp07.pdf\n1 h 30\nCours C8\n\n\n9\nC9\nLangage, chapitre 8 : Matplotlib et Seaborn\npython_ch08_graphiques_clair.pdf\n1 h 30\nFiches de Matplotlib et de Seaborn\n\n\n9\nTP9\nAtelier A2 : analyse input-output\natelier_a2_input_output_clair.pdf\n1 h 30\nCours C7 à C9\n\n\n10\nC10\nLangage, chapitre 9 : SciPy\npython_ch09_scipy_clair.pdf\n1 h 30\nFiche de SciPy ; python_tp08.pdf\n\n\n10\nTP10\nAtelier A1 : algèbre linéaire et matricielle\natelier_a1_algebre_clair.pdf\n1 h 30\natelier_a2_input_output_tp.pdf\n\n\n11\nC11\nLangage, chapitre 10 : statsmodels\npython_ch10_statsmodels_clair.pdf\n1 h 30\nFiche de statsmodels ; python_tp09.pdf\n\n\n11\nTP11\nAtelier A4 : micro, macro et finance\natelier_a4_micro_macro_clair.pdf\n1 h 30\natelier_a1_algebre_tp.pdf\n\n\n12\nC12\nLangage, chapitre 11 : scikit-learn\npython_ch11_sklearn_clair.pdf\n1 h 30\nFiche de scikit-learn ; python_tp10.pdf\n\n\n12\nTP12\nAtelier A6 : économétrie\natelier_a6_econometrie_clair.pdf\n1 h 30\natelier_a4_micro_macro_tp.pdf ; « Relation fondamentale », chapitres 1 et 2\n\n\n13\nC13\nLangage, chapitre 12 : PyTorch\npython_ch12_pytorch_clair.pdf\n1 h 30\nFiche de PyTorch ; PyTorch installé (annexe B du manuel) ; python_tp11.pdf\n\n\n13\nTP13\nAtelier A5 : analyse des données\natelier_a5_analyse_donnees_clair.pdf\n1 h 30\natelier_a6_econometrie_tp.pdf\n\n\n14\nC14\nAtelier A3 : statistique et probabilités\natelier_a3_stat_proba_clair.pdf\n1 h 30\npython_tp12.pdf ; atelier_a5_analyse_donnees_tp.pdf\n\n\n14\nTP14\nAtelier A7 : ML, DL et IA\natelier_a7_apprentissage_clair.pdf\n1 h 30\nCours C12 et C13\n\n\n15\nC15\nPrésentation des projets (1re partie)\nLes travaux des étudiants : un script, ses données, un court rapport Quarto\n1 h 30\nLe projet\n\n\n15\nTP15\nPrésentation des projets (2e partie), questions\nLes travaux des étudiants\n1 h 30\nLe projet\n\n\n\nL’ordre des ateliers suit l’arrivée des bibliothèques : A2 dès que NumPy, pandas et Matplotlib sont vus ; A1, A4 et A3 après SciPy ; A6 après statsmodels ; A5 après scikit-learn ; A7 après PyTorch. A3, qui ressemble le plus à un cours (lois, estimation, tests), prend la place du cours en semaine 14. Chaque fiche de TP se fait sur machine, en 1 h 30 ; ses résultats attendus sont en dernière page.\n\n\n\n\n\n\n\n\n\n\n\nSemaines\nÀ faire\nSupport\n\n\n\n\n2 à 13\nLire le chapitre du polycopié avant le cours\nlangage_python_polycopie.pdf\n\n\n7 à 13\nLire la fiche de la bibliothèque avant son chapitre\nfiches_bibliotheques.pdf\n\n\n10 à 14\nFiches de TP des chapitres 8 à 12, la semaine qui suit le cours\npython_tp08.pdf à python_tp12.pdf\n\n\n10 à 15\nFiche de chaque atelier, la semaine qui suit l’atelier\natelier_a1_algebre_tp.pdf, etc. (dans chaque dossier d’atelier)\n\n\n6 à 14\nLe manuel, chaque chapitre sur deux semaines, avec son Beamer et sa fiche de TD (voir ci-dessous)\nmanuel_v04.pdf ; 03_manuel/beamer/ ; 03_manuel/td/\n\n\n\nLe manuel reprend le langage, puis l’applique aux méthodes. Ses chapitres se lisent quand le cours a présenté leurs bibliothèques ; le chapitre 4 se lit donc avant le chapitre 3, puisque statsmodels vient avant scikit-learn :\n\n\n\n\n\n\n\n\n\n\nSemaines\nChapitre du manuel\nBeamer\nFiche de TD\nAtelier qui le prolonge\n\n\n\n\n6 et 7, puis 10\n1 : fondements de la programmation avec Python (la dernière section, « Du Python de base au Python scientifique », et les diapositives correspondantes du Beamer en semaine 10, après SciPy)\nbeamer_chapitre_1_clair.pdf\ntd_chapitre_1.pdf\n—\n\n\n10 et 11\n2 : algèbre linéaire numérique et analyse input-output\nbeamer_chapitre_2_clair.pdf\ntd_chapitre_2.pdf\nA1, A2\n\n\n12 et 13\n3 : analyse des données multidimensionnelles\nbeamer_chapitre_3_clair.pdf\ntd_chapitre_3.pdf\nA5\n\n\n11 et 12\n4 : économétrie sous Python\nbeamer_chapitre_4_clair.pdf\ntd_chapitre_4.pdf\nA6\n\n\n13 et 14\n5 : machine learning, deep learning et intelligence artificielle\nbeamer_chapitre_5_clair.pdf\ntd_chapitre_5.pdf\nA7\n\n\n\nLes corrigés des fiches de TD sont à la fin de chaque chapitre, dans le manuel.\n\n\n\n\n\n\n\n\n\n\n\n\nQuand\nSéance\nSupport\nDurée\n\n\n\n\nSemaine 2\nÉcrire avec Quarto : un rapport PDF et une présentation Beamer, avec R et Python (les trois spécialités)\nguide_rstudio_beamer_clair.pdf, partie Quarto ; manuel guide_rstudio.pdf ; projet modèle premier_projet/\n1 h 30\n\n\nSemaine 2 ou 3\nChoisir son thème de mémoire (les trois spécialités, et les six thèmes à dominante Python)\nthemes_memoires_beamer_clair.pdf ; polycopié themes_memoires.pdf\n1 h 30\n\n\nSemaine 3 ou 4\nLe mémoire « projet d’entreprise » (Startup ou PME) et les quatre projets du M2 EQS\nguide_projet_entreprise_beamer_clair.pdf ; guide et gabarit\n1 h 30\n\n\n\nLa séance Quarto vient tôt : les comptes rendus de TP, les projets de la semaine 15 et le mémoire s’écrivent ensuite en Quarto. Le guide RStudio est le même pour les Master 2 EQS, EA et FCI.\nLe dépôt des projets d’entreprise auprès de la cellule d’orientation se fait en octobre et novembre (date fixée par l’université) : la seconde séance doit la précéder.\n\n\n\n\nPolycopié du cours de langage (langage_python_polycopie.pdf) : les douze chapitres, les exercices et leurs corrigés ; la référence de chaque cours.\nFiches des bibliothèques (fiches_bibliotheques.pdf) : une fiche par bibliothèque, à lire avant le chapitre qui la présente.\nManuel (manuel_v04.pdf) : la référence du travail personnel ; annexe A (glossaire), annexe B (installation des bibliothèques), annexe C (correspondance entre R et Python).\n« Relation fondamentale » (relation_fondamentale.pdf) : le document de cadrage qui relie l’économétrie, l’apprentissage automatique et le deep learning ; à lire avec l’atelier A6, à relire avec l’atelier A7.\nThèmes de mémoire (themes_memoires.pdf) : les six thèmes à dominante Python (PY1 à PY6) s’appuient sur les ateliers ; leurs données sont, pour la plupart, déjà dans commun/data/.\n\n\n\n\n\n\n\n\n\n\n\n\n\nBloc\nCours\nTP\nHeures\n\n\n\n\nIntroduction et installation\n1\n1\n3 h\n\n\nCours de langage (chapitres 1 à 12)\n12\n—\n18 h\n\n\nFiches de TP des chapitres 1 à 7\n—\n7\n10 h 30\n\n\nAteliers A1 à A7\n1\n6\n10 h 30\n\n\nPrésentation des projets\n1\n1\n3 h\n\n\nTotal du module\n15\n15\n45 h\n\n\nHors module : Quarto, mémoires\n\n\n4 h 30\n\n\nTravail personnel : 5 fiches de TP de langage, 7 fiches d’atelier, le manuel (5 chapitres, 5 fiches de TD)\n\n\nenviron 40 h"
+  },
+  {
+    "objectID": "programme.html#avant-la-première-séance-en-autonomie",
+    "href": "programme.html#avant-la-première-séance-en-autonomie",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "À faire\nSupport\nDurée\n\n\n\n\nInstaller Python 3.15.2 et VS Code, créer l’environnement .venv\nguide_vscode.pdf\n1 h à 2 h\n\n\nou installer Python 3.12 et Spyder (voie conda)\nguide_spyder.pdf\n1 h à 2 h\n\n\nLire l’avant-propos et l’introduction du manuel\nmanuel_v04.pdf\n30 min"
+  },
+  {
+    "objectID": "programme.html#les-quinze-semaines",
+    "href": "programme.html#les-quinze-semaines",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Sem.\nSéance\nContenu\nSupport\nDurée\nÀ préparer\n\n\n\n\n1\nC1\nIntroduction : le cours, la méthode, la reproductibilité\nbeamer_introduction_clair.pdf\n1 h 30\nUn des deux guides d’installation\n\n\n1\nTP1\nInstallation vérifiée, premiers pas dans l’IDE\nguide_vscode_beamer_clair.pdf (ou Spyder)\n1 h 30\nPython installé\n\n\n2\nC2\nLangage, chapitre 1 : installer Python, premiers pas et syntaxe\npython_ch01_installer_clair.pdf\n1 h 30\nPolycopié, chapitre 1\n\n\n2\nTP2\nFiche du chapitre 1\npython_tp01.pdf\n1 h 30\nCours C2\n\n\n3\nC3\nLangage, chapitre 2 : nombres, flottants et module math\npython_ch02_nombres_clair.pdf\n1 h 30\nPolycopié, chapitre 2\n\n\n3\nTP3\nFiche du chapitre 2\npython_tp02.pdf\n1 h 30\nCours C3\n\n\n4\nC4\nLangage, chapitre 3 : chaînes, listes et tuples\npython_ch03_sequences_clair.pdf\n1 h 30\nPolycopié, chapitre 3\n\n\n4\nTP4\nFiche du chapitre 3\npython_tp03.pdf\n1 h 30\nCours C4\n\n\n5\nC5\nLangage, chapitre 4 : conditions, dictionnaires et ensembles\npython_ch04_conditions_clair.pdf\n1 h 30\nPolycopié, chapitre 4\n\n\n5\nTP5\nFiche du chapitre 4\npython_tp04.pdf\n1 h 30\nCours C5\n\n\n6\nC6\nLangage, chapitre 5 : boucles, fonctions, classes, fichiers et exceptions\npython_ch05_fonctions_clair.pdf\n1 h 30\nPolycopié, chapitre 5\n\n\n6\nTP6\nFiche du chapitre 5\npython_tp05.pdf\n1 h 30\nCours C6\n\n\n7\nC7\nLangage, chapitre 6 : NumPy\npython_ch06_numpy_clair.pdf\n1 h 30\nFiche de NumPy, dans fiches_bibliotheques.pdf\n\n\n7\nTP7\nFiche du chapitre 6\npython_tp06.pdf\n1 h 30\nCours C7\n\n\n8\nC8\nLangage, chapitre 7 : pandas\npython_ch07_pandas_clair.pdf\n1 h 30\nFiche de pandas\n\n\n8\nTP8\nFiche du chapitre 7\npython_tp07.pdf\n1 h 30\nCours C8\n\n\n9\nC9\nLangage, chapitre 8 : Matplotlib et Seaborn\npython_ch08_graphiques_clair.pdf\n1 h 30\nFiches de Matplotlib et de Seaborn\n\n\n9\nTP9\nAtelier A2 : analyse input-output\natelier_a2_input_output_clair.pdf\n1 h 30\nCours C7 à C9\n\n\n10\nC10\nLangage, chapitre 9 : SciPy\npython_ch09_scipy_clair.pdf\n1 h 30\nFiche de SciPy ; python_tp08.pdf\n\n\n10\nTP10\nAtelier A1 : algèbre linéaire et matricielle\natelier_a1_algebre_clair.pdf\n1 h 30\natelier_a2_input_output_tp.pdf\n\n\n11\nC11\nLangage, chapitre 10 : statsmodels\npython_ch10_statsmodels_clair.pdf\n1 h 30\nFiche de statsmodels ; python_tp09.pdf\n\n\n11\nTP11\nAtelier A4 : micro, macro et finance\natelier_a4_micro_macro_clair.pdf\n1 h 30\natelier_a1_algebre_tp.pdf\n\n\n12\nC12\nLangage, chapitre 11 : scikit-learn\npython_ch11_sklearn_clair.pdf\n1 h 30\nFiche de scikit-learn ; python_tp10.pdf\n\n\n12\nTP12\nAtelier A6 : économétrie\natelier_a6_econometrie_clair.pdf\n1 h 30\natelier_a4_micro_macro_tp.pdf ; « Relation fondamentale », chapitres 1 et 2\n\n\n13\nC13\nLangage, chapitre 12 : PyTorch\npython_ch12_pytorch_clair.pdf\n1 h 30\nFiche de PyTorch ; PyTorch installé (annexe B du manuel) ; python_tp11.pdf\n\n\n13\nTP13\nAtelier A5 : analyse des données\natelier_a5_analyse_donnees_clair.pdf\n1 h 30\natelier_a6_econometrie_tp.pdf\n\n\n14\nC14\nAtelier A3 : statistique et probabilités\natelier_a3_stat_proba_clair.pdf\n1 h 30\npython_tp12.pdf ; atelier_a5_analyse_donnees_tp.pdf\n\n\n14\nTP14\nAtelier A7 : ML, DL et IA\natelier_a7_apprentissage_clair.pdf\n1 h 30\nCours C12 et C13\n\n\n15\nC15\nPrésentation des projets (1re partie)\nLes travaux des étudiants : un script, ses données, un court rapport Quarto\n1 h 30\nLe projet\n\n\n15\nTP15\nPrésentation des projets (2e partie), questions\nLes travaux des étudiants\n1 h 30\nLe projet\n\n\n\nL’ordre des ateliers suit l’arrivée des bibliothèques : A2 dès que NumPy, pandas et Matplotlib sont vus ; A1, A4 et A3 après SciPy ; A6 après statsmodels ; A5 après scikit-learn ; A7 après PyTorch. A3, qui ressemble le plus à un cours (lois, estimation, tests), prend la place du cours en semaine 14. Chaque fiche de TP se fait sur machine, en 1 h 30 ; ses résultats attendus sont en dernière page."
+  },
+  {
+    "objectID": "programme.html#le-travail-personnel-semaine-par-semaine",
+    "href": "programme.html#le-travail-personnel-semaine-par-semaine",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Semaines\nÀ faire\nSupport\n\n\n\n\n2 à 13\nLire le chapitre du polycopié avant le cours\nlangage_python_polycopie.pdf\n\n\n7 à 13\nLire la fiche de la bibliothèque avant son chapitre\nfiches_bibliotheques.pdf\n\n\n10 à 14\nFiches de TP des chapitres 8 à 12, la semaine qui suit le cours\npython_tp08.pdf à python_tp12.pdf\n\n\n10 à 15\nFiche de chaque atelier, la semaine qui suit l’atelier\natelier_a1_algebre_tp.pdf, etc. (dans chaque dossier d’atelier)\n\n\n6 à 14\nLe manuel, chaque chapitre sur deux semaines, avec son Beamer et sa fiche de TD (voir ci-dessous)\nmanuel_v04.pdf ; 03_manuel/beamer/ ; 03_manuel/td/\n\n\n\nLe manuel reprend le langage, puis l’applique aux méthodes. Ses chapitres se lisent quand le cours a présenté leurs bibliothèques ; le chapitre 4 se lit donc avant le chapitre 3, puisque statsmodels vient avant scikit-learn :\n\n\n\n\n\n\n\n\n\n\nSemaines\nChapitre du manuel\nBeamer\nFiche de TD\nAtelier qui le prolonge\n\n\n\n\n6 et 7, puis 10\n1 : fondements de la programmation avec Python (la dernière section, « Du Python de base au Python scientifique », et les diapositives correspondantes du Beamer en semaine 10, après SciPy)\nbeamer_chapitre_1_clair.pdf\ntd_chapitre_1.pdf\n—\n\n\n10 et 11\n2 : algèbre linéaire numérique et analyse input-output\nbeamer_chapitre_2_clair.pdf\ntd_chapitre_2.pdf\nA1, A2\n\n\n12 et 13\n3 : analyse des données multidimensionnelles\nbeamer_chapitre_3_clair.pdf\ntd_chapitre_3.pdf\nA5\n\n\n11 et 12\n4 : économétrie sous Python\nbeamer_chapitre_4_clair.pdf\ntd_chapitre_4.pdf\nA6\n\n\n13 et 14\n5 : machine learning, deep learning et intelligence artificielle\nbeamer_chapitre_5_clair.pdf\ntd_chapitre_5.pdf\nA7\n\n\n\nLes corrigés des fiches de TD sont à la fin de chaque chapitre, dans le manuel."
+  },
+  {
+    "objectID": "programme.html#les-séances-hors-module-quarto-et-mémoires",
+    "href": "programme.html#les-séances-hors-module-quarto-et-mémoires",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Quand\nSéance\nSupport\nDurée\n\n\n\n\nSemaine 2\nÉcrire avec Quarto : un rapport PDF et une présentation Beamer, avec R et Python (les trois spécialités)\nguide_rstudio_beamer_clair.pdf, partie Quarto ; manuel guide_rstudio.pdf ; projet modèle premier_projet/\n1 h 30\n\n\nSemaine 2 ou 3\nChoisir son thème de mémoire (les trois spécialités, et les six thèmes à dominante Python)\nthemes_memoires_beamer_clair.pdf ; polycopié themes_memoires.pdf\n1 h 30\n\n\nSemaine 3 ou 4\nLe mémoire « projet d’entreprise » (Startup ou PME) et les quatre projets du M2 EQS\nguide_projet_entreprise_beamer_clair.pdf ; guide et gabarit\n1 h 30\n\n\n\nLa séance Quarto vient tôt : les comptes rendus de TP, les projets de la semaine 15 et le mémoire s’écrivent ensuite en Quarto. Le guide RStudio est le même pour les Master 2 EQS, EA et FCI.\nLe dépôt des projets d’entreprise auprès de la cellule d’orientation se fait en octobre et novembre (date fixée par l’université) : la seconde séance doit la précéder."
+  },
+  {
+    "objectID": "programme.html#les-supports-dappui",
+    "href": "programme.html#les-supports-dappui",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Polycopié du cours de langage (langage_python_polycopie.pdf) : les douze chapitres, les exercices et leurs corrigés ; la référence de chaque cours.\nFiches des bibliothèques (fiches_bibliotheques.pdf) : une fiche par bibliothèque, à lire avant le chapitre qui la présente.\nManuel (manuel_v04.pdf) : la référence du travail personnel ; annexe A (glossaire), annexe B (installation des bibliothèques), annexe C (correspondance entre R et Python).\n« Relation fondamentale » (relation_fondamentale.pdf) : le document de cadrage qui relie l’économétrie, l’apprentissage automatique et le deep learning ; à lire avec l’atelier A6, à relire avec l’atelier A7.\nThèmes de mémoire (themes_memoires.pdf) : les six thèmes à dominante Python (PY1 à PY6) s’appuient sur les ateliers ; leurs données sont, pour la plupart, déjà dans commun/data/."
+  },
+  {
+    "objectID": "programme.html#les-volumes",
+    "href": "programme.html#les-volumes",
+    "title": "Programme du semestre",
+    "section": "",
+    "text": "Bloc\nCours\nTP\nHeures\n\n\n\n\nIntroduction et installation\n1\n1\n3 h\n\n\nCours de langage (chapitres 1 à 12)\n12\n—\n18 h\n\n\nFiches de TP des chapitres 1 à 7\n—\n7\n10 h 30\n\n\nAteliers A1 à A7\n1\n6\n10 h 30\n\n\nPrésentation des projets\n1\n1\n3 h\n\n\nTotal du module\n15\n15\n45 h\n\n\nHors module : Quarto, mémoires\n\n\n4 h 30\n\n\nTravail personnel : 5 fiches de TP de langage, 7 fiches d’atelier, le manuel (5 chapitres, 5 fiches de TD)\n\n\nenviron 40 h"
+  },
+  {
+    "objectID": "manuel.html",
+    "href": "manuel.html",
+    "title": "Manuel",
+    "section": "",
+    "text": "Le manuel Programmation scientifique Python pour l’économiste quantitativiste et le statisticien : une introduction, cinq chapitres, une conclusion et trois annexes (glossaire, installation des bibliothèques, correspondance entre R et Python). Chaque chapitre a son Beamer et sa fiche de TD ; les corrigés sont à la fin du chapitre, dans le manuel. Le manuel est le support du travail personnel : chaque chapitre se lit sur deux semaines, dès que le cours a présenté ses bibliothèques (voir le programme)."
+  },
+  {
+    "objectID": "manuel.html#le-manuel",
+    "href": "manuel.html#le-manuel",
+    "title": "Manuel",
+    "section": "Le manuel",
+    "text": "Le manuel\n\n\n\nSupport\nFichiers\n\n\n\n\nManuel « Programmation scientifique Python »Cinq chapitres et leurs exercices corrigés ; en PDF.\nPDF"
+  },
+  {
+    "objectID": "manuel.html#les-beamer",
+    "href": "manuel.html#les-beamer",
+    "title": "Manuel",
+    "section": "Les Beamer",
+    "text": "Les Beamer\n\n\n\nSupport\nFichiers\n\n\n\n\nIntroductionCours C1 : le cours, la méthode, la reproductibilité.\nclair · sombre\n\n\nChapitre 1 — Fondements de la programmation avec PythonTravail personnel, semaines 6 et 7, puis 10.\nclair · sombre\n\n\nChapitre 2 — Algèbre linéaire numérique et analyse input-outputTravail personnel, semaines 10 et 11.\nclair · sombre\n\n\nChapitre 3 — Analyse des données multidimensionnellesTravail personnel, semaines 12 et 13.\nclair · sombre\n\n\nChapitre 4 — Économétrie sous PythonTravail personnel, semaines 11 et 12.\nclair · sombre\n\n\nChapitre 5 — Machine learning, deep learning et intelligence artificielleTravail personnel, semaines 13 et 14.\nclair · sombre"
+  },
+  {
+    "objectID": "manuel.html#les-fiches-de-td",
+    "href": "manuel.html#les-fiches-de-td",
+    "title": "Manuel",
+    "section": "Les fiches de TD",
+    "text": "Les fiches de TD\n\n\n\nSupport\nFichiers\n\n\n\n\nFiche du chapitre 1Fondements de la programmation avec Python\nfiche\n\n\nFiche du chapitre 2Algèbre linéaire numérique et analyse input-output\nfiche\n\n\nFiche du chapitre 3Analyse des données multidimensionnelles\nfiche\n\n\nFiche du chapitre 4Économétrie sous Python\nfiche\n\n\nFiche du chapitre 5Machine learning, deep learning et intelligence artificielle\nfiche"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Programmation scientifique Python",
+    "section": "",
+    "text": "Ce site réunit tout l’enseignement de programmation scientifique Python du semestre : le cours de langage en douze chapitres, avec son polycopié, ses fiches de TP et les fiches des bibliothèques ; les sept ateliers d’application, un par module de la maquette ; le manuel, ses Beamer et ses fiches de TD ; les guides d’installation ; les documents sur les mémoires de fin d’études.\n\n\nCommencer\n\nPréparer son ordinateur avec l’un des deux guides d’installation.\nSuivre le programme du semestre : chaque séance, son support, sa durée, ce qu’il faut préparer.\nFaire la fiche de TP de chaque chapitre, sur machine, après la séance.\n\n\n\nLes cinq blocs\n\nEnvironnement : guides VS Code, Spyder et RStudio\nLangage Python : douze chapitres, de la base aux bibliothèques\nAteliers : algèbre, input-output, statistique, micro et macro, analyse des données, économétrie, ML et DL\nManuel : le livre, ses Beamer, ses fiches de TD\nMémoires : thèmes et projets d’entreprise\n\n\n\nUne règle fixe l’ordre du cours : aucune bibliothèque n’est utilisée avant le chapitre qui la présente. Chaque Beamer existe en deux thèmes : clair pour une salle éclairée, sombre pour un écran dans une salle sombre. Un Beamer dont la présentation animée est prête a aussi un lien animé : elle s’ouvre dans le navigateur, sans rien installer, et avance étape par étape (flèche droite : étape suivante ; flèche gauche : étape précédente ; F : plein écran). Les versions des logiciels, les données et les notations sont les mêmes dans tous les supports."
+  },
+  {
+    "objectID": "applications.html",
+    "href": "applications.html",
+    "title": "Ateliers",
+    "section": "",
+    "text": "Sept ateliers appliquent le langage aux modules de la maquette du M2 EQS. Chacun a un Beamer de 1 h 30 et une fiche de TP sur machine ; chacun suppose acquis les chapitres du cours de langage qu’il utilise. Ils prennent d’autres exemples que les chapitres du manuel : A1 et A2 prolongent le chapitre 2, A5 le chapitre 3, A6 le chapitre 4, A7 le chapitre 5 ; A3 et A4 sont nouveaux."
+  },
+  {
+    "objectID": "applications.html#les-ateliers",
+    "href": "applications.html#les-ateliers",
+    "title": "Ateliers",
+    "section": "Les ateliers",
+    "text": "Les ateliers\n\n\n\nSupport\nFichiers\n\n\n\n\nAtelier A1 — Algèbre linéaire et matricielleSystèmes, valeurs propres, chaîne de Markov, Cholesky, SVD, conditionnement. Chapitres de langage : 6 à 9.\nclair · sombre · animé · TP\n\n\nAtelier A2 — Analyse input-outputLeontief, multiplicateurs, Ghosh, modèle des prix, TES 2020-2023 de l’ONS. Chapitres de langage : 6 à 8.\nclair · sombre · TP\n\n\nAtelier A3 — Statistique et probabilitésLois, simulation, estimation, tests, loi des grands nombres. Chapitres de langage : 6 à 9.\nclair · sombre · TP\n\n\nAtelier A4 — Micro, macro et financeConsommateur, marché et taxe, IS-LM, Solow, VAN et TRI. Chapitres de langage : 6, 8 et 9.\nclair · sombre · TP\n\n\nAtelier A5 — Analyse des donnéesACP, AFC et classification sur des données algériennes. Chapitres de langage : 6 à 8 et 11.\nclair · sombre · TP\n\n\nAtelier A6 — ÉconométrieCoupe transversale, séries temporelles et panels. Chapitres de langage : 6, 7 et 10.\nclair · sombre · TP\n\n\nAtelier A7 — ML, DL et IADescente de gradient, scoring, réseau à la main, série à régimes. Chapitres de langage : 6, 7, 11 et 12.\nclair · sombre · TP"
+  },
+  {
+    "objectID": "applications.html#le-document-de-cadrage",
+    "href": "applications.html#le-document-de-cadrage",
+    "title": "Ateliers",
+    "section": "Le document de cadrage",
+    "text": "Le document de cadrage\n\n\n\nSupport\nFichiers\n\n\n\n\nRelation fondamentaleUne seule formule pour l’économétrie, l’apprentissage automatique et le deep learning ; à lire avec les ateliers A6 et A7.\ndocument"
+  },
+  {
+    "objectID": "environnement.html",
+    "href": "environnement.html",
+    "title": "Environnement",
+    "section": "",
+    "text": "Deux guides mènent au même résultat, un ordinateur prêt pour Python : Visual Studio Code avec Python 3.15.2 et un environnement .venv (la voie du cours), ou Spyder avec Python 3.12 et conda. Le guide RStudio prépare R, puis apprend à écrire ses documents avec Markdown et Quarto : un rapport PDF et une présentation Beamer. Chaque guide existe en manuel détaillé et en Beamer ; les trois servent aussi les Master 2 EA et FCI."
+  },
+  {
+    "objectID": "environnement.html#les-guides",
+    "href": "environnement.html#les-guides",
+    "title": "Environnement",
+    "section": "Les guides",
+    "text": "Les guides\n\n\n\nSupport\nFichiers\n\n\n\n\nPréparer Visual Studio Code pour PythonInstallation, environnement virtuel, première utilisation.\nmanuel · clair · sombre\n\n\nPréparer l’environnement Python avec SpyderMiniforge, l’environnement conda du cours, Spyder.\nmanuel · clair · sombre\n\n\nPréparer l’environnement R avec RStudioInstaller R et RStudio, projets et scripts, Python dans RStudio, puis Markdown et Quarto : un rapport PDF et une présentation Beamer.\nmanuel · clair · sombre · projet modèle (.zip)"
+  },
+  {
+    "objectID": "langage.html",
+    "href": "langage.html",
+    "title": "Langage Python",
+    "section": "",
+    "text": "Le cours de langage, de la base aux bibliothèques, en douze chapitres de 1 h 30. Les chapitres 1 à 5 n’utilisent que Python et sa bibliothèque standard ; les chapitres 6 à 12 présentent chacun une bibliothèque, qui n’est jamais utilisée avant. Chaque chapitre a son Beamer et sa fiche de TP (1 h 30 sur machine, résultats attendus en dernière page)."
+  },
+  {
+    "objectID": "langage.html#le-polycopié-et-les-fiches",
+    "href": "langage.html#le-polycopié-et-les-fiches",
+    "title": "Langage Python",
+    "section": "Le polycopié et les fiches",
+    "text": "Le polycopié et les fiches\n\n\n\nSupport\nFichiers\n\n\n\n\nPolycopié du cours de langageLes douze chapitres, les exercices et leurs corrigés.\npolycopié\n\n\nFiches des bibliothèquesPour chaque bibliothèque : histoire, auteurs, inspirations, versions, installation, importation et configuration.\nfiches"
+  },
+  {
+    "objectID": "langage.html#python-de-base-chapitres-1-à-5",
+    "href": "langage.html#python-de-base-chapitres-1-à-5",
+    "title": "Langage Python",
+    "section": "Python de base (chapitres 1 à 5)",
+    "text": "Python de base (chapitres 1 à 5)\n\n\n\nSupport\nFichiers\n\n\n\n\nChapitre 1 — Installer Python, premiers pas et syntaxeL’environnement du cours, la console, les premiers calculs, les règles d’écriture.\nclair · sombre · TP\n\n\nChapitre 2 — Nombres, flottants et module mathEntiers exacts, flottants arrondis ; annuité, second degré, cycles d’un AR(2).\nclair · sombre · TP\n\n\nChapitre 3 — Chaînes, listes et tuplesL’indexation à partir de 0 ; statistique descriptive à la main, Gini et Lorenz.\nclair · sombre · TP\n\n\nChapitre 4 — Conditions, dictionnaires et ensemblesDécider avec if, ranger par nom, compter ; lois discrètes et dénombrement.\nclair · sombre · TP\n\n\nChapitre 5 — Boucles, fonctions, classes, fichiers et exceptionsBissection, Newton, cobweb, Simpson, IS-LM ; lire un fichier de l’ONS.\nclair · sombre · TP"
+  },
+  {
+    "objectID": "langage.html#les-bibliothèques-chapitres-6-à-12",
+    "href": "langage.html#les-bibliothèques-chapitres-6-à-12",
+    "title": "Langage Python",
+    "section": "Les bibliothèques (chapitres 6 à 12)",
+    "text": "Les bibliothèques (chapitres 6 à 12)\n\n\n\nSupport\nFichiers\n\n\n\n\nChapitre 6 — NumPy : tableaux et calcul vectoriséLe ndarray, le calcul sans boucle, le hasard reproductible, le modèle de Leontief.\nclair · sombre · TP\n\n\nChapitre 7 — pandas : tableaux de données et séries temporellesSeries et DataFrame ; lire, sélectionner, grouper, fusionner ; WDI, RGPH 2008, TES.\nclair · sombre · TP\n\n\nChapitre 8 — Matplotlib et Seaborn : tracer et enregistrerLa figure et le repère ; Phillips, Lorenz, Brent ; les graphiques statistiques.\nclair · sombre · TP\n\n\nChapitre 9 — SciPy : optimiser, intégrer, testerLe producteur et le consommateur, les intégrales, les lois et les tests.\nclair · sombre · TP\n\n\nChapitre 10 — statsmodels : régression, logit et séries temporellesLes moindres carrés, les formules, les tests, le logit, l’ARIMA.\nclair · sombre · TP\n\n\nChapitre 11 — scikit-learn : apprendre et prévoirfit et predict, l’erreur hors échantillon, la validation croisée, la régularisation.\nclair · sombre · TP\n\n\nChapitre 12 — PyTorch : tenseurs, gradients et réseaux de neuronesLe tenseur, le gradient automatique, la descente de gradient, un premier réseau.\nclair · sombre · TP"
+  },
+  {
+    "objectID": "memoires.html",
+    "href": "memoires.html",
+    "title": "Mémoires",
+    "section": "",
+    "text": "Les thèmes de mémoire des trois Master 2 (EQS, EA, FCI), avec six thèmes à dominante Python pour le M2 EQS, et le parcours du mémoire « projet d’entreprise » (Startup ou PME), avec les quatre projets du M2 EQS et le gabarit Quarto."
+  },
+  {
+    "objectID": "memoires.html#les-thèmes",
+    "href": "memoires.html#les-thèmes",
+    "title": "Mémoires",
+    "section": "Les thèmes",
+    "text": "Les thèmes\n\n\n\nSupport\nFichiers\n\n\n\n\nThèmes de mémoireLes thèmes adossés aux modules, les thèmes à dominante Python (PY1 à PY6), les projets d’entreprise, la première liste.\npolycopié · clair · sombre"
+  },
+  {
+    "objectID": "memoires.html#le-mémoire-projet-dentreprise",
+    "href": "memoires.html#le-mémoire-projet-dentreprise",
+    "title": "Mémoires",
+    "section": "Le mémoire « projet d’entreprise »",
+    "text": "Le mémoire « projet d’entreprise »\n\n\n\nSupport\nFichiers\n\n\n\n\nGuide du mémoire et catalogue des projets EQSCadre, parcours, annexe en six axes, BMC, prototype, notation, calendrier.\nguide · clair · sombre\n\n\nGabarit Quarto du mémoireDossier autonome à copier : page de garde, partie théorique, annexe, plan financier calculé en R.\ngabarit (.zip) · exemple compilé"
+  }
+]

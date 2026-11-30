@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Programme du semestre – M2 EQS · Python</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-7f537555e85d979099ed792706140d7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-ef57b4dee4be2fdb4764f8bbcc157d36.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-7f537555e85d979099ed792706140d7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Pas de résultats",
+    "search-matching-documents-text": "documents trouvés",
+    "search-copy-link-title": "Copier le lien vers la recherche",
+    "search-hide-matches-text": "Cacher les correspondances additionnelles",
+    "search-more-match-text": "correspondance de plus dans ce document",
+    "search-more-matches-text": "correspondances de plus dans ce document",
+    "search-clear-button-title": "Effacer",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuler",
+    "search-submit-button-title": "Envoyer",
+    "search-label": "Recherche"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">M2 EQS · Python</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Recherche"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Basculer la navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Accueil</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./programme.html" aria-current="page"> 
+<span class="menu-text">Programme</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./environnement.html"> 
+<span class="menu-text">Environnement</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./langage.html"> 
+<span class="menu-text">Langage</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./applications.html"> 
+<span class="menu-text">Ateliers</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./manuel.html"> 
+<span class="menu-text">Manuel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./memoires.html"> 
+<span class="menu-text">Mémoires</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Basculer le mode sombre"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Programme du semestre</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- Page écrite par outils/site.py à partir de PROGRAMME_SEMESTRE.md. -->
+<div class="programme">
+<p>Le parcours du semestre, séance par séance : le support, sa durée, ce qu’il faut préparer. Le module « Programmation scientifique Python » a trois fils : le cours de langage (douze chapitres), les sept ateliers d’application et le manuel. Une règle fixe l’ordre : <strong>aucune bibliothèque n’est utilisée avant le chapitre du cours de langage qui la présente</strong>. Chaque atelier vient donc après les chapitres de langage dont il a besoin. Les mémoires se lancent en parallèle, dès les premières semaines.</p>
+<p><strong>Calendrier.</strong> Quinze semaines. Chaque semaine, une séance de cours de 1&nbsp;h&nbsp;30 (C1 à C15) et une séance de TP de 1&nbsp;h&nbsp;30 sur machine (TP1 à TP15), soit 22&nbsp;h&nbsp;30 de cours et 22&nbsp;h&nbsp;30 de TP. Dans une semaine, le cours précède le TP : le TP applique le cours de la semaine.</p>
+<ul>
+<li><strong>Le cours</strong> suit le cours de langage, un chapitre par semaine, puis l’atelier A3 et les projets.</li>
+<li><strong>Le TP</strong> fait d’abord la fiche du chapitre de la semaine (chapitres 1 à 7), puis, une fois les bibliothèques présentées, un atelier par semaine : on suit le Beamer de l’atelier sur machine, en tapant le code.</li>
+<li><strong>Le travail personnel</strong> reprend ce qui ne tient pas dans les séances : les fiches de TP des chapitres 8 à 12, les fiches des ateliers, la lecture du manuel avec ses Beamer et ses fiches de TD.</li>
+</ul>
+<p>Les Beamer existent en deux thèmes : on projette <code>_clair.pdf</code> (salle éclairée) ou <code>_sombre.pdf</code>. Les chemins partent du dossier <code>python_eqs_v04/</code>. Chaque Beamer a aussi sa présentation animée, à rendre une fois : <code>05_animations/&lt;projet&gt;/export/&lt;nom&gt;.html</code> (voir <code>05_animations/LISEZMOI.md</code>).</p>
+<section id="avant-la-première-séance-en-autonomie" class="level2">
+<h2 class="anchored" data-anchor-id="avant-la-première-séance-en-autonomie">Avant la première séance (en autonomie)</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 43%">
+<col style="width: 43%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">À faire</th>
+<th style="text-align: left;">Support</th>
+<th style="text-align: left;">Durée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Installer Python 3.15.2 et VS Code, créer l’environnement <code>.venv</code></td>
+<td style="text-align: left;"><a href="pdf/00_environnement/vscode/guide_vscode.pdf"><code>guide_vscode.pdf</code></a></td>
+<td style="text-align: left;">1 h à 2 h</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>ou</em> installer Python 3.12 et Spyder (voie conda)</td>
+<td style="text-align: left;"><a href="pdf/00_environnement/spyder/guide_spyder.pdf"><code>guide_spyder.pdf</code></a></td>
+<td style="text-align: left;">1 h à 2 h</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Lire l’avant-propos et l’introduction du manuel</td>
+<td style="text-align: left;"><a href="pdf/03_manuel/manuel/_book/manuel_v04.pdf"><code>manuel_v04.pdf</code></a></td>
+<td style="text-align: left;">30 min</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="les-quinze-semaines" class="level2">
+<h2 class="anchored" data-anchor-id="les-quinze-semaines">Les quinze semaines</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 8%">
+<col style="width: 30%">
+<col style="width: 28%">
+<col style="width: 8%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Sem.</th>
+<th style="text-align: center;">Séance</th>
+<th style="text-align: left;">Contenu</th>
+<th style="text-align: left;">Support</th>
+<th style="text-align: center;">Durée</th>
+<th style="text-align: left;">À préparer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">C1</td>
+<td style="text-align: left;">Introduction : le cours, la méthode, la reproductibilité</td>
+<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_introduction_clair.pdf"><code>beamer_introduction_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Un des deux guides d’installation</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">TP1</td>
+<td style="text-align: left;">Installation vérifiée, premiers pas dans l’IDE</td>
+<td style="text-align: left;"><a href="pdf/00_environnement/vscode/guide_vscode_beamer_clair.pdf"><code>guide_vscode_beamer_clair.pdf</code></a> (ou Spyder)</td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Python installé</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">C2</td>
+<td style="text-align: left;">Langage, chapitre 1 : installer Python, premiers pas et syntaxe</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch01/python_ch01_installer_clair.pdf"><code>python_ch01_installer_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Polycopié, chapitre 1</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">TP2</td>
+<td style="text-align: left;">Fiche du chapitre 1</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/tp/python_tp01.pdf"><code>python_tp01.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Cours C2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">C3</td>
+<td style="text-align: left;">Langage, chapitre 2 : nombres, flottants et module <code>math</code></td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch02/python_ch02_nombres_clair.pdf"><code>python_ch02_nombres_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Polycopié, chapitre 2</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">TP3</td>
+<td style="text-align: left;">Fiche du chapitre 2</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/tp/python_tp02.pdf"><code>python_tp02.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Cours C3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">C4</td>
+<td style="text-align: left;">Langage, chapitre 3 : chaînes, listes et tuples</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch03/python_ch03_sequences_clair.pdf"><code>python_ch03_sequences_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Polycopié, chapitre 3</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">TP4</td>
+<td style="text-align: left;">Fiche du chapitre 3</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/tp/python_tp03.pdf"><code>python_tp03.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Cours C4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">C5</td>
+<td style="text-align: left;">Langage, chapitre 4 : conditions, dictionnaires et ensembles</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch04/python_ch04_conditions_clair.pdf"><code>python_ch04_conditions_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Polycopié, chapitre 4</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">TP5</td>
+<td style="text-align: left;">Fiche du chapitre 4</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/tp/python_tp04.pdf"><code>python_tp04.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Cours C5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">C6</td>
+<td style="text-align: left;">Langage, chapitre 5 : boucles, fonctions, classes, fichiers et exceptions</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch05/python_ch05_fonctions_clair.pdf"><code>python_ch05_fonctions_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Polycopié, chapitre 5</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">TP6</td>
+<td style="text-align: left;">Fiche du chapitre 5</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/tp/python_tp05.pdf"><code>python_tp05.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Cours C6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">C7</td>
+<td style="text-align: left;">Langage, chapitre 6 : NumPy</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch06/python_ch06_numpy_clair.pdf"><code>python_ch06_numpy_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Fiche de NumPy, dans <a href="pdf/01_langage_python/fiches_bibliotheques/fiches_bibliotheques.pdf"><code>fiches_bibliotheques.pdf</code></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">TP7</td>
+<td style="text-align: left;">Fiche du chapitre 6</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/tp/python_tp06.pdf"><code>python_tp06.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Cours C7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">C8</td>
+<td style="text-align: left;">Langage, chapitre 7 : pandas</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch07/python_ch07_pandas_clair.pdf"><code>python_ch07_pandas_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Fiche de pandas</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">TP8</td>
+<td style="text-align: left;">Fiche du chapitre 7</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/tp/python_tp07.pdf"><code>python_tp07.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Cours C8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">C9</td>
+<td style="text-align: left;">Langage, chapitre 8 : Matplotlib et Seaborn</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch08/python_ch08_graphiques_clair.pdf"><code>python_ch08_graphiques_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Fiches de Matplotlib et de Seaborn</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">TP9</td>
+<td style="text-align: left;">Atelier A2 : analyse input-output</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a2_input_output/atelier_a2_input_output_clair.pdf"><code>atelier_a2_input_output_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Cours C7 à C9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">C10</td>
+<td style="text-align: left;">Langage, chapitre 9 : SciPy</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch09/python_ch09_scipy_clair.pdf"><code>python_ch09_scipy_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Fiche de SciPy ; <a href="pdf/01_langage_python/tp/python_tp08.pdf"><code>python_tp08.pdf</code></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">TP10</td>
+<td style="text-align: left;">Atelier A1 : algèbre linéaire et matricielle</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a1_algebre/atelier_a1_algebre_clair.pdf"><code>atelier_a1_algebre_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a2_input_output/atelier_a2_input_output_tp.pdf"><code>atelier_a2_input_output_tp.pdf</code></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">C11</td>
+<td style="text-align: left;">Langage, chapitre 10 : statsmodels</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch10/python_ch10_statsmodels_clair.pdf"><code>python_ch10_statsmodels_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Fiche de statsmodels ; <a href="pdf/01_langage_python/tp/python_tp09.pdf"><code>python_tp09.pdf</code></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">TP11</td>
+<td style="text-align: left;">Atelier A4 : micro, macro et finance</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a4_micro_macro/atelier_a4_micro_macro_clair.pdf"><code>atelier_a4_micro_macro_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a1_algebre/atelier_a1_algebre_tp.pdf"><code>atelier_a1_algebre_tp.pdf</code></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">C12</td>
+<td style="text-align: left;">Langage, chapitre 11 : scikit-learn</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch11/python_ch11_sklearn_clair.pdf"><code>python_ch11_sklearn_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Fiche de scikit-learn ; <a href="pdf/01_langage_python/tp/python_tp10.pdf"><code>python_tp10.pdf</code></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">TP12</td>
+<td style="text-align: left;">Atelier A6 : économétrie</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a6_econometrie/atelier_a6_econometrie_clair.pdf"><code>atelier_a6_econometrie_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a4_micro_macro/atelier_a4_micro_macro_tp.pdf"><code>atelier_a4_micro_macro_tp.pdf</code></a> ; « Relation fondamentale », chapitres 1 et 2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">13</td>
+<td style="text-align: center;">C13</td>
+<td style="text-align: left;">Langage, chapitre 12 : PyTorch</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/ch12/python_ch12_pytorch_clair.pdf"><code>python_ch12_pytorch_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Fiche de PyTorch ; PyTorch installé (annexe B du manuel) ; <a href="pdf/01_langage_python/tp/python_tp11.pdf"><code>python_tp11.pdf</code></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">13</td>
+<td style="text-align: center;">TP13</td>
+<td style="text-align: left;">Atelier A5 : analyse des données</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a5_analyse_donnees/atelier_a5_analyse_donnees_clair.pdf"><code>atelier_a5_analyse_donnees_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a6_econometrie/atelier_a6_econometrie_tp.pdf"><code>atelier_a6_econometrie_tp.pdf</code></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">C14</td>
+<td style="text-align: left;">Atelier A3 : statistique et probabilités</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a3_stat_proba/atelier_a3_stat_proba_clair.pdf"><code>atelier_a3_stat_proba_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/tp/python_tp12.pdf"><code>python_tp12.pdf</code></a> ; <a href="pdf/02_applications/a5_analyse_donnees/atelier_a5_analyse_donnees_tp.pdf"><code>atelier_a5_analyse_donnees_tp.pdf</code></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">TP14</td>
+<td style="text-align: left;">Atelier A7 : ML, DL et IA</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a7_apprentissage/atelier_a7_apprentissage_clair.pdf"><code>atelier_a7_apprentissage_clair.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Cours C12 et C13</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">C15</td>
+<td style="text-align: left;">Présentation des projets (1re partie)</td>
+<td style="text-align: left;">Les travaux des étudiants : un script, ses données, un court rapport Quarto</td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Le projet</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">TP15</td>
+<td style="text-align: left;">Présentation des projets (2e partie), questions</td>
+<td style="text-align: left;">Les travaux des étudiants</td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+<td style="text-align: left;">Le projet</td>
+</tr>
+</tbody>
+</table>
+<p>L’ordre des ateliers suit l’arrivée des bibliothèques : A2 dès que NumPy, pandas et Matplotlib sont vus ; A1, A4 et A3 après SciPy ; A6 après statsmodels ; A5 après scikit-learn ; A7 après PyTorch. A3, qui ressemble le plus à un cours (lois, estimation, tests), prend la place du cours en semaine 14. Chaque fiche de TP se fait sur machine, en 1&nbsp;h&nbsp;30 ; ses résultats attendus sont en dernière page.</p>
+</section>
+<section id="le-travail-personnel-semaine-par-semaine" class="level2">
+<h2 class="anchored" data-anchor-id="le-travail-personnel-semaine-par-semaine">Le travail personnel, semaine par semaine</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Semaines</th>
+<th style="text-align: left;">À faire</th>
+<th style="text-align: left;">Support</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">2 à 13</td>
+<td style="text-align: left;">Lire le chapitre du polycopié avant le cours</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/polycopie/langage_python_polycopie.pdf"><code>langage_python_polycopie.pdf</code></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">7 à 13</td>
+<td style="text-align: left;">Lire la fiche de la bibliothèque avant son chapitre</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/fiches_bibliotheques/fiches_bibliotheques.pdf"><code>fiches_bibliotheques.pdf</code></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">10 à 14</td>
+<td style="text-align: left;">Fiches de TP des chapitres 8 à 12, la semaine qui suit le cours</td>
+<td style="text-align: left;"><a href="pdf/01_langage_python/tp/python_tp08.pdf"><code>python_tp08.pdf</code></a> à <a href="pdf/01_langage_python/tp/python_tp12.pdf"><code>python_tp12.pdf</code></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">10 à 15</td>
+<td style="text-align: left;">Fiche de chaque atelier, la semaine qui suit l’atelier</td>
+<td style="text-align: left;"><a href="pdf/02_applications/a1_algebre/atelier_a1_algebre_tp.pdf"><code>atelier_a1_algebre_tp.pdf</code></a>, etc. (dans chaque dossier d’atelier)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">6 à 14</td>
+<td style="text-align: left;">Le manuel, chaque chapitre sur deux semaines, avec son Beamer et sa fiche de TD (voir ci-dessous)</td>
+<td style="text-align: left;"><a href="pdf/03_manuel/manuel/_book/manuel_v04.pdf"><code>manuel_v04.pdf</code></a> ; <code>03_manuel/beamer/</code> ; <code>03_manuel/td/</code></td>
+</tr>
+</tbody>
+</table>
+<p>Le manuel reprend le langage, puis l’applique aux méthodes. Ses chapitres se lisent quand le cours a présenté leurs bibliothèques ; le chapitre 4 se lit donc avant le chapitre 3, puisque statsmodels vient avant scikit-learn :</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Semaines</th>
+<th style="text-align: left;">Chapitre du manuel</th>
+<th style="text-align: left;">Beamer</th>
+<th style="text-align: left;">Fiche de TD</th>
+<th style="text-align: left;">Atelier qui le prolonge</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">6 et 7, puis 10</td>
+<td style="text-align: left;">1 : fondements de la programmation avec Python (la dernière section, « Du Python de base au Python scientifique », et les diapositives correspondantes du Beamer en semaine 10, après SciPy)</td>
+<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_chapitre_1_clair.pdf"><code>beamer_chapitre_1_clair.pdf</code></a></td>
+<td style="text-align: left;"><a href="pdf/03_manuel/td/td_chapitre_1.pdf"><code>td_chapitre_1.pdf</code></a></td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">10 et 11</td>
+<td style="text-align: left;">2 : algèbre linéaire numérique et analyse input-output</td>
+<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_chapitre_2_clair.pdf"><code>beamer_chapitre_2_clair.pdf</code></a></td>
+<td style="text-align: left;"><a href="pdf/03_manuel/td/td_chapitre_2.pdf"><code>td_chapitre_2.pdf</code></a></td>
+<td style="text-align: left;">A1, A2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">12 et 13</td>
+<td style="text-align: left;">3 : analyse des données multidimensionnelles</td>
+<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_chapitre_3_clair.pdf"><code>beamer_chapitre_3_clair.pdf</code></a></td>
+<td style="text-align: left;"><a href="pdf/03_manuel/td/td_chapitre_3.pdf"><code>td_chapitre_3.pdf</code></a></td>
+<td style="text-align: left;">A5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">11 et 12</td>
+<td style="text-align: left;">4 : économétrie sous Python</td>
+<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_chapitre_4_clair.pdf"><code>beamer_chapitre_4_clair.pdf</code></a></td>
+<td style="text-align: left;"><a href="pdf/03_manuel/td/td_chapitre_4.pdf"><code>td_chapitre_4.pdf</code></a></td>
+<td style="text-align: left;">A6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">13 et 14</td>
+<td style="text-align: left;">5 : machine learning, deep learning et intelligence artificielle</td>
+<td style="text-align: left;"><a href="pdf/03_manuel/beamer/beamer_chapitre_5_clair.pdf"><code>beamer_chapitre_5_clair.pdf</code></a></td>
+<td style="text-align: left;"><a href="pdf/03_manuel/td/td_chapitre_5.pdf"><code>td_chapitre_5.pdf</code></a></td>
+<td style="text-align: left;">A7</td>
+</tr>
+</tbody>
+</table>
+<p>Les corrigés des fiches de TD sont à la fin de chaque chapitre, dans le manuel.</p>
+</section>
+<section id="les-séances-hors-module-quarto-et-mémoires" class="level2">
+<h2 class="anchored" data-anchor-id="les-séances-hors-module-quarto-et-mémoires">Les séances hors module : Quarto et mémoires</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 33%">
+<col style="width: 41%">
+<col style="width: 9%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Quand</th>
+<th style="text-align: left;">Séance</th>
+<th style="text-align: left;">Support</th>
+<th style="text-align: center;">Durée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Semaine 2</td>
+<td style="text-align: left;">Écrire avec Quarto : un rapport PDF et une présentation Beamer, avec R et Python (les trois spécialités)</td>
+<td style="text-align: left;"><a href="pdf/00_environnement/rstudio/guide_rstudio_beamer_clair.pdf"><code>guide_rstudio_beamer_clair.pdf</code></a>, partie Quarto ; manuel <a href="pdf/00_environnement/rstudio/guide_rstudio.pdf"><code>guide_rstudio.pdf</code></a> ; projet modèle <code>premier_projet/</code></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Semaine 2 ou 3</td>
+<td style="text-align: left;">Choisir son thème de mémoire (les trois spécialités, et les six thèmes à dominante Python)</td>
+<td style="text-align: left;"><a href="pdf/04_memoires/themes/themes_memoires_beamer_clair.pdf"><code>themes_memoires_beamer_clair.pdf</code></a> ; polycopié <a href="pdf/04_memoires/themes/themes_memoires.pdf"><code>themes_memoires.pdf</code></a></td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Semaine 3 ou 4</td>
+<td style="text-align: left;">Le mémoire « projet d’entreprise » (Startup ou PME) et les quatre projets du M2 EQS</td>
+<td style="text-align: left;"><a href="pdf/04_memoires/projet_entreprise/guide_projet_entreprise_beamer_clair.pdf"><code>guide_projet_entreprise_beamer_clair.pdf</code></a> ; guide et gabarit</td>
+<td style="text-align: center;">1&nbsp;h&nbsp;30</td>
+</tr>
+</tbody>
+</table>
+<p>La séance Quarto vient tôt : les comptes rendus de TP, les projets de la semaine 15 et le mémoire s’écrivent ensuite en Quarto. Le guide RStudio est le même pour les Master 2 EQS, EA et FCI.</p>
+<p>Le dépôt des projets d’entreprise auprès de la cellule d’orientation se fait en octobre et novembre (date fixée par l’université) : la seconde séance doit la précéder.</p>
+</section>
+<section id="les-supports-dappui" class="level2">
+<h2 class="anchored" data-anchor-id="les-supports-dappui">Les supports d’appui</h2>
+<ul>
+<li><strong>Polycopié du cours de langage</strong> (<a href="pdf/01_langage_python/polycopie/langage_python_polycopie.pdf"><code>langage_python_polycopie.pdf</code></a>) : les douze chapitres, les exercices et leurs corrigés ; la référence de chaque cours.</li>
+<li><strong>Fiches des bibliothèques</strong> (<a href="pdf/01_langage_python/fiches_bibliotheques/fiches_bibliotheques.pdf"><code>fiches_bibliotheques.pdf</code></a>) : une fiche par bibliothèque, à lire avant le chapitre qui la présente.</li>
+<li><strong>Manuel</strong> (<a href="pdf/03_manuel/manuel/_book/manuel_v04.pdf"><code>manuel_v04.pdf</code></a>) : la référence du travail personnel ; annexe A (glossaire), annexe B (installation des bibliothèques), annexe C (correspondance entre R et Python).</li>
+<li><strong>« Relation fondamentale »</strong> (<a href="pdf/02_applications/relation_fondamentale/relation_fondamentale.pdf"><code>relation_fondamentale.pdf</code></a>) : le document de cadrage qui relie l’économétrie, l’apprentissage automatique et le deep learning ; à lire avec l’atelier A6, à relire avec l’atelier A7.</li>
+<li><strong>Thèmes de mémoire</strong> (<a href="pdf/04_memoires/themes/themes_memoires.pdf"><code>themes_memoires.pdf</code></a>) : les six thèmes à dominante Python (PY1 à PY6) s’appuient sur les ateliers ; leurs données sont, pour la plupart, déjà dans <code>commun/data/</code>.</li>
+</ul>
+</section>
+<section id="les-volumes" class="level2">
+<h2 class="anchored" data-anchor-id="les-volumes">Les volumes</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Bloc</th>
+<th style="text-align: center;">Cours</th>
+<th style="text-align: center;">TP</th>
+<th style="text-align: center;">Heures</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Introduction et installation</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">3 h</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cours de langage (chapitres 1 à 12)</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">18 h</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Fiches de TP des chapitres 1 à 7</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">10&nbsp;h&nbsp;30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ateliers A1 à A7</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">10&nbsp;h&nbsp;30</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Présentation des projets</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">3 h</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Total du module</strong></td>
+<td style="text-align: center;"><strong>15</strong></td>
+<td style="text-align: center;"><strong>15</strong></td>
+<td style="text-align: center;"><strong>45 h</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hors module : Quarto, mémoires</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">4&nbsp;h&nbsp;30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Travail personnel : 5 fiches de TP de langage, 7 fiches d’atelier, le manuel (5 chapitres, 5 fiches de TD)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">environ 40 h</td>
+</tr>
+</tbody>
+</table>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copié");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copié");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Hicham Kebieche — Université Abderrahmane Mira de Béjaïa, FSECSG — Année universitaire 2026-2027</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

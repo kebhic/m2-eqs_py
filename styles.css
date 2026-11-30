@@ -1,0 +1,11 @@
+/* Site : tableaux de supports lisibles, liens bien visibles. */
+table td { vertical-align: top; }
+table td:first-child { width: 58%; }
+table a { white-space: nowrap; font-weight: 500; }
+h2 { margin-top: 1.8rem; }
+/* Programme : les largeurs de colonnes de PROGRAMME_SEMESTRE.md (tirets de la ligne d'alignement). */
+.programme table { table-layout: fixed; width: 100%; }
+.programme table td:first-child { width: auto; }
+.programme table a, .programme table code { white-space: normal; overflow-wrap: anywhere; }
+.programme table th { white-space: nowrap; }
+.programme table th, .programme table td { padding-right: 0.6rem; }
