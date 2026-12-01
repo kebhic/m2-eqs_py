@@ -1046,6 +1046,10 @@
   }
   #tourner[hidden] { display: none; }
   @media (hover: hover) { #tourner { display: none; } }
+  /* Enchaînement sans coupure : l'image de l'étape quittée reste à l'écran jusqu'à ce que la vidéo
+     de l'étape suivante ait peint sa première image (voir le script « enchaînement »). */
+  .reveal .backgrounds .slide-background.garde { visibility: visible !important; opacity: 1 !important; display: block !important; z-index: 1 !important; }
+  .reveal .backgrounds .slide-background.attente { visibility: visible !important; opacity: 0.001 !important; }
 </style>
 <button id="plein-ecran" type="button" aria-label="Plein écran" title="Plein écran (F)">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
@@ -1091,6 +1095,48 @@
   }
   window.addEventListener('orientationchange', function () { setTimeout(verifier, 300); });
   verifier();
+})();
+
+(function () {
+  // Enchaînement sans coupure. Chaque étape est une vidéo ; sa première image est la dernière de
+  // l'étape précédente. Sans précaution, le navigateur montre un instant le fond noir pendant qu'il
+  // prépare la vidéo suivante. Ici, l'étape quittée reste affichée (classe « garde ») et la nouvelle
+  // reste transparente (classe « attente ») jusqu'à ce que sa première image soit peinte.
+  var affiche = null, jeton = 0;
+  function fond(slide) { return slide ? Reveal.getSlideBackground(slide) : null; }
+  function precharger() {
+    document.querySelectorAll('.reveal .backgrounds video').forEach(function (v) {
+      if (v.preload !== 'auto') { v.preload = 'auto'; }
+    });
+  }
+  function quandPrete(v, suite) {
+    var fini = false;
+    function ok() { if (!fini) { fini = true; suite(); } }
+    if (!v) { ok(); return; }
+    if (v.requestVideoFrameCallback) {
+      v.requestVideoFrameCallback(function () { ok(); });
+    } else {
+      v.addEventListener('playing', function () { requestAnimationFrame(function () { requestAnimationFrame(ok); }); }, { once: true });
+    }
+    if (v.readyState >= 2 && !v.paused && v.currentTime > 0.05) { requestAnimationFrame(ok); }
+    setTimeout(ok, 1200);                                   // au pire, on n'attend pas plus
+  }
+  Reveal.on('ready', function (e) { affiche = fond(e.currentSlide); precharger(); });
+  Reveal.on('slidechanged', function (e) {
+    var n = ++jeton, garde = affiche, nouveau = fond(e.currentSlide);
+    document.querySelectorAll('.reveal .backgrounds .slide-background.garde, .reveal .backgrounds .slide-background.attente')
+      .forEach(function (b) { if (b !== garde) { b.classList.remove('garde'); } b.classList.remove('attente'); });
+    if (!nouveau || !garde || garde === nouveau) { affiche = nouveau; precharger(); return; }
+    garde.classList.add('garde');
+    nouveau.classList.add('attente');
+    quandPrete(nouveau.querySelector('video'), function () {
+      if (n !== jeton) { return; }
+      nouveau.classList.remove('attente');
+      affiche = nouveau;
+      requestAnimationFrame(function () { if (n === jeton) { garde.classList.remove('garde'); } });
+    });
+    precharger();
+  });
 })();
 </script>
 
