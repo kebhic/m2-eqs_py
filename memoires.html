@@ -77,6 +77,18 @@ ul.task-list li input[type="checkbox"] {
 <meta name="theme-color" content="#1C2128">
 <meta name="author" content="Hicham Kebieche">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>
+  // « faire glisser la frise » : affiché seulement quand la frise dépasse son cadre.
+  (function () {
+    function maj() {
+      document.querySelectorAll('.frise').forEach(function (f) {
+        var n = f.nextElementSibling;
+        if (n && n.classList.contains('frise-glisser')) { n.hidden = f.scrollWidth <= f.clientWidth + 1; }
+      });
+    }
+    window.addEventListener('load', maj); window.addEventListener('resize', maj);
+  })();
+</script>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -371,7 +383,7 @@ ul.task-list li input[type="checkbox"] {
 <p><span class="cellule-num">[1]</span></p>
 <p><span class="cellule-titre">Thèmes de mémoire</span> <span class="cellule-desc">Les thèmes adossés aux modules, les thèmes à dominante Python (PY1 à PY6), les projets d’entreprise, la première liste.</span></p>
 <div class="cellule-sorties">
-<p><a href="pdf/04_memoires/themes/themes_memoires.pdf" class="fichier"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>polycopie.pdf</a> <a href="pdf/04_memoires/themes/themes_memoires_beamer_clair.pdf" class="fichier"><i class="bi bi-sun" aria-hidden="true"></i>clair.pdf</a> <a href="pdf/04_memoires/themes/themes_memoires_beamer_sombre.pdf" class="fichier"><i class="bi bi-moon" aria-hidden="true"></i>sombre.pdf</a> <a href="animations/mem_themes/themes_memoires_beamer.html" class="fichier fichier-anime"><i class="bi bi-play-fill" aria-hidden="true"></i>animé</a></p>
+<p><a href="pdf/04_memoires/themes/themes_memoires.pdf" class="fichier"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>themes.pdf</a> <a href="pdf/04_memoires/themes/themes_memoires_beamer_clair.pdf" class="fichier"><i class="bi bi-sun" aria-hidden="true"></i>clair.pdf</a> <a href="pdf/04_memoires/themes/themes_memoires_beamer_sombre.pdf" class="fichier"><i class="bi bi-moon" aria-hidden="true"></i>sombre.pdf</a> <a href="animations/mem_themes/themes_memoires_beamer.html" class="fichier fichier-anime"><i class="bi bi-play-fill" aria-hidden="true"></i>animé</a></p>
 </div>
 </div>
 </div>

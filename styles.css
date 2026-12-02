@@ -158,13 +158,13 @@ main table a.fichier { margin: 0.1rem 0.2rem 0.1rem 0; font-size: 0.72rem; }
 
 /* La frise des imports */
 .frise { margin-top: 0.6rem; border: 1px solid var(--filet); border-radius: 10px; padding: 0.9rem 1rem 0.7rem; background: var(--panneau); overflow-x: auto; }
-.frise-grille { display: grid; grid-template-columns: 3.4rem repeat(15, minmax(3.1rem, 1fr)); gap: 6px 5px; min-width: 820px; align-items: end; }
+.frise-grille { display: grid; grid-template-columns: 2.7rem repeat(15, minmax(2.45rem, 1fr)); gap: 6px 4px; min-width: 640px; align-items: end; }
 .f-etiq { font-family: "JetBrains Mono", monospace; font-size: 0.8rem; font-weight: 700; color: var(--texte); align-self: center; }
-.f-import { position: relative; min-height: 6.4rem; border-left: 1px dashed var(--vert); }
+.f-import { position: relative; min-height: 7.4rem; border-left: 1px dashed var(--vert); }
 .f-import:empty { border-left-color: transparent; }
-.f-import .lib { position: absolute; left: 0.3rem; bottom: 0.15rem; transform: rotate(-58deg); transform-origin: left bottom; white-space: nowrap; font-family: "JetBrains Mono", monospace; font-size: 0.68rem; color: var(--vert); }
+.f-import .lib { position: absolute; left: 0.3rem; bottom: 0.15rem; transform: rotate(-72deg); transform-origin: left bottom; white-space: nowrap; font-family: "JetBrains Mono", monospace; font-size: 0.68rem; color: var(--vert); }
 .f-import .lib span { color: var(--attenue); }
-.f-bloc { display: flex; align-items: center; justify-content: center; height: 2.2rem; border-radius: 4px; font-family: "JetBrains Mono", monospace; font-size: 0.74rem; font-weight: 700; text-decoration: none; color: #FFFFFF; }
+.f-bloc { display: flex; align-items: center; justify-content: center; height: 2.2rem; border-radius: 4px; font-family: "JetBrains Mono", monospace; font-size: 0.72rem; font-weight: 700; text-decoration: none; color: #FFFFFF; overflow: hidden; white-space: nowrap; }
 .f-bloc:hover { outline: 2px solid #FFD43B; outline-offset: 1px; text-decoration: none; color: #FFFFFF; }
 .f-cours { background: var(--cyan); }
 .f-tp { background: var(--vert); }
@@ -175,6 +175,14 @@ main table a.fichier { margin: 0.1rem 0.2rem 0.1rem 0; font-size: 0.72rem; }
 body.quarto-dark .f-cours, body.quarto-dark .f-tp { color: #11151B; }
 .f-sem { font-family: "JetBrains Mono", monospace; font-size: 0.7rem; color: var(--attenue); text-align: center; }
 .frise-legende { font-size: 0.88rem; color: var(--attenue); margin: 0.5rem 0 0; }
+.frise-glisser { font-family: "JetBrains Mono", monospace; font-size: 0.72rem; color: var(--attenue); margin: 0.35rem 0 0; }
+.frise-glisser[hidden] { display: none; }
+
+/* Tableaux : sur un téléphone, ils défilent dans leur cadre au lieu d'élargir la page. */
+@media (max-width: 760px) {
+  #quarto-document-content table { display: block; max-width: 100%; overflow-x: auto; }
+  #quarto-document-content td code, #quarto-document-content p code { overflow-wrap: anywhere; }
+}
 
 /* L'arborescence du projet */
 .arbre { font-family: "JetBrains Mono", monospace; font-size: 0.9rem; line-height: 1.9; background: var(--panneau); border: 1px solid var(--filet); border-radius: 10px; padding: 1rem 1.2rem; overflow-x: auto; }

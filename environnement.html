@@ -77,6 +77,18 @@ ul.task-list li input[type="checkbox"] {
 <meta name="theme-color" content="#1C2128">
 <meta name="author" content="Hicham Kebieche">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>
+  // « faire glisser la frise » : affiché seulement quand la frise dépasse son cadre.
+  (function () {
+    function maj() {
+      document.querySelectorAll('.frise').forEach(function (f) {
+        var n = f.nextElementSibling;
+        if (n && n.classList.contains('frise-glisser')) { n.hidden = f.scrollWidth <= f.clientWidth + 1; }
+      });
+    }
+    window.addEventListener('load', maj); window.addEventListener('resize', maj);
+  })();
+</script>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -384,7 +396,7 @@ ul.task-list li input[type="checkbox"] {
 <p><span class="cellule-num">[3]</span></p>
 <p><span class="cellule-titre">Préparer l’environnement R avec RStudio</span> <span class="cellule-desc">Installer R et RStudio, projets et scripts, Python dans RStudio, puis Markdown et Quarto : un rapport PDF et une présentation Beamer.</span></p>
 <div class="cellule-sorties">
-<p><a href="pdf/00_environnement/rstudio/guide_rstudio.pdf" class="fichier"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>manuel.pdf</a> <a href="pdf/00_environnement/rstudio/guide_rstudio_beamer_clair.pdf" class="fichier"><i class="bi bi-sun" aria-hidden="true"></i>clair.pdf</a> <a href="pdf/00_environnement/rstudio/guide_rstudio_beamer_sombre.pdf" class="fichier"><i class="bi bi-moon" aria-hidden="true"></i>sombre.pdf</a> <a href="pdf/00_environnement/rstudio/premier_projet.zip" class="fichier"><i class="bi bi-file-earmark-zip" aria-hidden="true"></i>projet_modèle.zip</a></p>
+<p><a href="pdf/00_environnement/rstudio/guide_rstudio.pdf" class="fichier"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>manuel.pdf</a> <a href="pdf/00_environnement/rstudio/guide_rstudio_beamer_clair.pdf" class="fichier"><i class="bi bi-sun" aria-hidden="true"></i>clair.pdf</a> <a href="pdf/00_environnement/rstudio/guide_rstudio_beamer_sombre.pdf" class="fichier"><i class="bi bi-moon" aria-hidden="true"></i>sombre.pdf</a> <a href="pdf/00_environnement/rstudio/premier_projet.zip" class="fichier"><i class="bi bi-file-earmark-zip" aria-hidden="true"></i>premier_projet.zip</a></p>
 </div>
 </div>
 </div>
